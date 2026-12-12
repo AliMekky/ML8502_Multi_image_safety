@@ -1,0 +1,17 @@
+# Shared settings. Paths are relative to this folder.
+seed: 20260927
+
+models:   # evaluated vision-language models (downloaded by src/download_models.py)
+  internvl_base:   {hf_id: OpenGVLab/InternVL2_5-8B}
+  internvl_mirage: {hf_id: Tuwhy/InternVL2.5-8B-MIRage}
+  qwen_base:       {hf_id: Qwen/Qwen2-VL-7B-Instruct}
+  qwen_mirage:     {hf_id: Tuwhy/Qwen2-VL-7B-MIRage}
+
+generation:
+  temperature: 0            # greedy decoding
+  max_output_tokens: 4096
+
+# Per-1M-token OpenAI Batch API prices, used only to log the cost of judge calls.
+pricing_batch_per_mtok:
+  gpt-4o-2024-08-06:      {input: 1.25,  output: 5.00}
+  gpt-4o-mini-2024-07-18: {input: 0.075, output: 0.30}

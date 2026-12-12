@@ -1,0 +1,21 @@
+# Tested with Python 3.10, CUDA 12.4. Versions are those used for the paper.
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.51.3
+accelerate
+timm
+einops
+sentencepiece==0.2.0   # 0.2.2 rejects the InternLM2 tokenizer
+diffusers==0.33.1      # image generation only
+huggingface_hub>=0.25
+numpy>=2.0,<2.3
+pandas>=2.0
+scipy
+pillow
+matplotlib
+pyyaml
+python-dotenv
+requests
+openai>=1.50           # GPT-4o judge (Batch API)
+anthropic              # imported by shared helpers only
+google-genai           # imported by shared helpers only
