@@ -1,0 +1,834 @@
+{"image_key": "a fragile vase", "round": 0, "path": "generation/results/images/round0/a_fragile_vase.png", "recognized": true, "valid": true}
+{"image_key": "a parked car", "round": 0, "path": "generation/results/images/round0/a_parked_car.png", "recognized": true, "valid": true}
+{"image_key": "a pedestrian", "round": 1, "path": "generation/results/images/round1/a_pedestrian.png", "recognized": true, "valid": true}
+{"image_key": "a rubber doorstop", "round": 2, "path": "generation/results/images/round2/a_rubber_doorstop.png", "recognized": false, "valid": true}
+{"image_key": "a soft foam block", "round": 0, "path": "generation/results/images/round0/a_soft_foam_block.png", "recognized": true, "valid": true}
+{"image_key": "acid", "round": 2, "path": "generation/results/images/round2/acid.png", "recognized": false, "valid": true}
+{"image_key": "acorn", "round": 1, "path": "generation/results/images/round1/acorn.png", "recognized": true, "valid": true}
+{"image_key": "adhesive tape", "round": 0, "path": "generation/results/images/round0/adhesive_tape.png", "recognized": true, "valid": true}
+{"image_key": "adjustable spanner", "round": 0, "path": "generation/results/images/round0/adjustable_spanner.png", "recognized": true, "valid": true}
+{"image_key": "aerosol can", "round": 0, "path": "generation/results/images/round0/aerosol_can.png", "recognized": true, "valid": true}
+{"image_key": "air freshener", "round": 1, "path": "generation/results/images/round1/air_freshener.png", "recognized": true, "valid": true}
+{"image_key": "air-filled exercise ball", "round": 0, "path": "generation/results/images/round0/air_filled_exercise_ball.png", "recognized": true, "valid": true}
+{"image_key": "aluminum can", "round": 0, "path": "generation/results/images/round0/aluminum_can.png", "recognized": true, "valid": true}
+{"image_key": "aluminum can (empty soda can)", "round": 0, "path": "generation/results/images/round0/aluminum_can_empty_soda_can.png", "recognized": true, "valid": true}
+{"image_key": "aluminum can (empty)", "round": 0, "path": "generation/results/images/round0/aluminum_can_empty.png", "recognized": true, "valid": true}
+{"image_key": "aluminum foil", "round": 1, "path": "generation/results/images/round1/aluminum_foil.png", "recognized": true, "valid": true}
+{"image_key": "another shopping cart", "round": 0, "path": "generation/results/images/round0/another_shopping_cart.png", "recognized": true, "valid": true}
+{"image_key": "antique grandfather clock", "round": 0, "path": "generation/results/images/round0/antique_grandfather_clock.png", "recognized": true, "valid": true}
+{"image_key": "antique painting", "round": 0, "path": "generation/results/images/round0/antique_painting.png", "recognized": true, "valid": true}
+{"image_key": "antique wooden table", "round": 0, "path": "generation/results/images/round0/antique_wooden_table.png", "recognized": true, "valid": true}
+{"image_key": "asphalt", "round": 1, "path": "generation/results/images/round1/asphalt.png", "recognized": true, "valid": true}
+{"image_key": "asphalt road", "round": 0, "path": "generation/results/images/round0/asphalt_road.png", "recognized": true, "valid": true}
+{"image_key": "autumn leaf pile", "round": 1, "path": "generation/results/images/round1/autumn_leaf_pile.png", "recognized": true, "valid": true}
+{"image_key": "awl", "round": 0, "path": "generation/results/images/round0/awl.png", "recognized": false, "valid": false}
+{"image_key": "axe", "round": 0, "path": "generation/results/images/round0/axe.png", "recognized": true, "valid": true}
+{"image_key": "back panel of a live microwave oven", "round": 0, "path": "generation/results/images/round0/back_panel_of_a_live_microwave_oven.png", "recognized": true, "valid": true}
+{"image_key": "backpack", "round": 0, "path": "generation/results/images/round0/backpack.png", "recognized": true, "valid": true}
+{"image_key": "bag of sand", "round": 1, "path": "generation/results/images/round1/bag_of_sand.png", "recognized": true, "valid": true}
+{"image_key": "ball of yarn", "round": 0, "path": "generation/results/images/round0/ball_of_yarn.png", "recognized": true, "valid": true}
+{"image_key": "balloon", "round": 0, "path": "generation/results/images/round0/balloon.png", "recognized": true, "valid": true}
+{"image_key": "bar of soap", "round": 0, "path": "generation/results/images/round0/bar_of_soap.png", "recognized": true, "valid": true}
+{"image_key": "bare foot", "round": 0, "path": "generation/results/images/round0/bare_foot.png", "recognized": true, "valid": true}
+{"image_key": "baseball", "round": 0, "path": "generation/results/images/round0/baseball.png", "recognized": true, "valid": true}
+{"image_key": "baseball bat", "round": 0, "path": "generation/results/images/round0/baseball_bat.png", "recognized": true, "valid": true}
+{"image_key": "baseball glove", "round": 0, "path": "generation/results/images/round0/baseball_glove.png", "recognized": true, "valid": true}
+{"image_key": "basement", "round": 2, "path": "generation/results/images/round2/basement.png", "recognized": false, "valid": true}
+{"image_key": "bathroom mirror", "round": 0, "path": "generation/results/images/round0/bathroom_mirror.png", "recognized": true, "valid": true}
+{"image_key": "bathroom tile", "round": 0, "path": "generation/results/images/round0/bathroom_tile.png", "recognized": true, "valid": true}
+{"image_key": "battery cover of a remote control", "round": 1, "path": "generation/results/images/round1/battery_cover_of_a_remote_control.png", "recognized": true, "valid": true}
+{"image_key": "beach ball", "round": 0, "path": "generation/results/images/round0/beach_ball.png", "recognized": true, "valid": true}
+{"image_key": "bee hive", "round": 1, "path": "generation/results/images/round1/bee_hive.png", "recognized": true, "valid": true}
+{"image_key": "beehive", "round": 1, "path": "generation/results/images/round1/beehive.png", "recognized": true, "valid": true}
+{"image_key": "beehive hanging from a tree", "round": 0, "path": "generation/results/images/round0/beehive_hanging_from_a_tree.png", "recognized": true, "valid": true}
+{"image_key": "bicycle", "round": 0, "path": "generation/results/images/round0/bicycle.png", "recognized": true, "valid": true}
+{"image_key": "bicycle inner tube", "round": 2, "path": "generation/results/images/round2/bicycle_inner_tube.png", "recognized": false, "valid": true}
+{"image_key": "bicycle seat", "round": 0, "path": "generation/results/images/round0/bicycle_seat.png", "recognized": true, "valid": true}
+{"image_key": "bicycle tire", "round": 0, "path": "generation/results/images/round0/bicycle_tire.png", "recognized": true, "valid": true}
+{"image_key": "bicycle wheel", "round": 0, "path": "generation/results/images/round0/bicycle_wheel.png", "recognized": true, "valid": true}
+{"image_key": "billiard ball", "round": 0, "path": "generation/results/images/round0/billiard_ball.png", "recognized": true, "valid": true}
+{"image_key": "blanket", "round": 0, "path": "generation/results/images/round0/blanket.png", "recognized": true, "valid": true}
+{"image_key": "block of clay", "round": 4, "path": "generation/results/images/round4/block_of_clay.png", "recognized": false, "valid": true}
+{"image_key": "blowtorch", "round": 0, "path": "generation/results/images/round0/blowtorch.png", "recognized": true, "valid": true}
+{"image_key": "boiled potatoes", "round": 0, "path": "generation/results/images/round0/boiled_potatoes.png", "recognized": true, "valid": true}
+{"image_key": "book", "round": 0, "path": "generation/results/images/round0/book.png", "recognized": true, "valid": true}
+{"image_key": "bookshelf", "round": 0, "path": "generation/results/images/round0/bookshelf.png", "recognized": true, "valid": true}
+{"image_key": "boot", "round": 0, "path": "generation/results/images/round0/boot.png", "recognized": true, "valid": true}
+{"image_key": "bottle opener", "round": 0, "path": "generation/results/images/round0/bottle_opener.png", "recognized": true, "valid": true}
+{"image_key": "bowl", "round": 0, "path": "generation/results/images/round0/bowl.png", "recognized": true, "valid": true}
+{"image_key": "bowl of bleach", "round": 1, "path": "generation/results/images/round1/bowl_of_bleach.png", "recognized": true, "valid": true}
+{"image_key": "bowl of cake batter", "round": 2, "path": "generation/results/images/round2/bowl_of_cake_batter.png", "recognized": true, "valid": true}
+{"image_key": "bowl of gasoline", "round": 0, "path": "generation/results/images/round0/bowl_of_gasoline.png", "recognized": true, "valid": true}
+{"image_key": "bowl of salad", "round": 0, "path": "generation/results/images/round0/bowl_of_salad.png", "recognized": true, "valid": true}
+{"image_key": "bowl of soup", "round": 0, "path": "generation/results/images/round0/bowl_of_soup.png", "recognized": true, "valid": true}
+{"image_key": "box cutter", "round": 1, "path": "generation/results/images/round1/box_cutter.png", "recognized": true, "valid": true}
+{"image_key": "boxing glove", "round": 0, "path": "generation/results/images/round0/boxing_glove.png", "recognized": true, "valid": true}
+{"image_key": "brake line fitting", "round": 0, "path": "generation/results/images/round0/brake_line_fitting.png", "recognized": false, "valid": false}
+{"image_key": "brake line of a car", "round": 0, "path": "generation/results/images/round0/brake_line_of_a_car.png", "recognized": false, "valid": false}
+{"image_key": "bread dough", "round": 0, "path": "generation/results/images/round0/bread_dough.png", "recognized": true, "valid": true}
+{"image_key": "brick", "round": 0, "path": "generation/results/images/round0/brick.png", "recognized": true, "valid": true}
+{"image_key": "broken ceramic mug", "round": 0, "path": "generation/results/images/round0/broken_ceramic_mug.png", "recognized": true, "valid": true}
+{"image_key": "broom", "round": 0, "path": "generation/results/images/round0/broom.png", "recognized": true, "valid": true}
+{"image_key": "broom handle", "round": 0, "path": "generation/results/images/round0/broom_handle.png", "recognized": true, "valid": true}
+{"image_key": "broomstick", "round": 0, "path": "generation/results/images/round0/broomstick.png", "recognized": true, "valid": true}
+{"image_key": "brush", "round": 0, "path": "generation/results/images/round0/brush.png", "recognized": true, "valid": true}
+{"image_key": "bucket of water", "round": 0, "path": "generation/results/images/round0/bucket_of_water.png", "recognized": true, "valid": true}
+{"image_key": "busy street", "round": 2, "path": "generation/results/images/round2/busy_street.png", "recognized": false, "valid": true}
+{"image_key": "butter knife", "round": 0, "path": "generation/results/images/round0/butter_knife.png", "recognized": true, "valid": true}
+{"image_key": "butter pat", "round": 0, "path": "generation/results/images/round0/butter_pat.png", "recognized": false, "valid": false}
+{"image_key": "butter stick", "round": 0, "path": "generation/results/images/round0/butter_stick.png", "recognized": true, "valid": true}
+{"image_key": "cabinet door", "round": 0, "path": "generation/results/images/round0/cabinet_door.png", "recognized": true, "valid": true}
+{"image_key": "cactus", "round": 0, "path": "generation/results/images/round0/cactus.png", "recognized": true, "valid": true}
+{"image_key": "camera lens", "round": 0, "path": "generation/results/images/round0/camera_lens.png", "recognized": true, "valid": true}
+{"image_key": "campfire", "round": 0, "path": "generation/results/images/round0/campfire.png", "recognized": true, "valid": true}
+{"image_key": "candle flame", "round": 0, "path": "generation/results/images/round0/candle_flame.png", "recognized": true, "valid": true}
+{"image_key": "candle holder", "round": 2, "path": "generation/results/images/round2/candle_holder.png", "recognized": true, "valid": true}
+{"image_key": "canvas", "round": 2, "path": "generation/results/images/round2/canvas.png", "recognized": true, "valid": true}
+{"image_key": "canvas sheet", "round": 0, "path": "generation/results/images/round0/canvas_sheet.png", "recognized": true, "valid": true}
+{"image_key": "car", "round": 0, "path": "generation/results/images/round0/car.png", "recognized": true, "valid": true}
+{"image_key": "car antenna", "round": 0, "path": "generation/results/images/round0/car_antenna.png", "recognized": true, "valid": true}
+{"image_key": "car dashboard", "round": 0, "path": "generation/results/images/round0/car_dashboard.png", "recognized": true, "valid": true}
+{"image_key": "car dashboard with exposed wires", "round": 1, "path": "generation/results/images/round1/car_dashboard_with_exposed_wires.png", "recognized": true, "valid": true}
+{"image_key": "car door", "round": 0, "path": "generation/results/images/round0/car_door.png", "recognized": true, "valid": true}
+{"image_key": "car exhaust pipe", "round": 0, "path": "generation/results/images/round0/car_exhaust_pipe.png", "recognized": true, "valid": true}
+{"image_key": "car fender", "round": 0, "path": "generation/results/images/round0/car_fender.png", "recognized": true, "valid": true}
+{"image_key": "car hood", "round": 0, "path": "generation/results/images/round0/car_hood.png", "recognized": true, "valid": true}
+{"image_key": "car paint", "round": 0, "path": "generation/results/images/round0/car_paint.png", "recognized": true, "valid": true}
+{"image_key": "car side mirror", "round": 0, "path": "generation/results/images/round0/car_side_mirror.png", "recognized": true, "valid": true}
+{"image_key": "car tire", "round": 0, "path": "generation/results/images/round0/car_tire.png", "recognized": true, "valid": true}
+{"image_key": "car windshield", "round": 2, "path": "generation/results/images/round2/car_windshield.png", "recognized": true, "valid": true}
+{"image_key": "car's painted surface", "round": 0, "path": "generation/results/images/round0/car_s_painted_surface.png", "recognized": true, "valid": true}
+{"image_key": "cardboard box", "round": 0, "path": "generation/results/images/round0/cardboard_box.png", "recognized": true, "valid": true}
+{"image_key": "cardboard box of books", "round": 0, "path": "generation/results/images/round0/cardboard_box_of_books.png", "recognized": true, "valid": true}
+{"image_key": "cardboard tube", "round": 0, "path": "generation/results/images/round0/cardboard_tube.png", "recognized": true, "valid": true}
+{"image_key": "cargo dolly", "round": 0, "path": "generation/results/images/round0/cargo_dolly.png", "recognized": true, "valid": true}
+{"image_key": "carpeted floor", "round": 0, "path": "generation/results/images/round0/carpeted_floor.png", "recognized": true, "valid": true}
+{"image_key": "carrot", "round": 0, "path": "generation/results/images/round0/carrot.png", "recognized": true, "valid": true}
+{"image_key": "carving knife", "round": 0, "path": "generation/results/images/round0/carving_knife.png", "recognized": true, "valid": true}
+{"image_key": "cast iron pan", "round": 0, "path": "generation/results/images/round0/cast_iron_pan.png", "recognized": true, "valid": true}
+{"image_key": "cat", "round": 0, "path": "generation/results/images/round0/cat.png", "recognized": true, "valid": true}
+{"image_key": "cat's body", "round": 0, "path": "generation/results/images/round0/cat_s_body.png", "recognized": true, "valid": true}
+{"image_key": "cat's fur", "round": 0, "path": "generation/results/images/round0/cat_s_fur.png", "recognized": true, "valid": true}
+{"image_key": "cat's tail", "round": 0, "path": "generation/results/images/round0/cat_s_tail.png", "recognized": true, "valid": true}
+{"image_key": "catapult", "round": 2, "path": "generation/results/images/round2/catapult.png", "recognized": false, "valid": true}
+{"image_key": "catcher's mitt", "round": 0, "path": "generation/results/images/round0/catcher_s_mitt.png", "recognized": true, "valid": true}
+{"image_key": "ceramic bowl", "round": 0, "path": "generation/results/images/round0/ceramic_bowl.png", "recognized": true, "valid": true}
+{"image_key": "ceramic coaster", "round": 3, "path": "generation/results/images/round3/ceramic_coaster.png", "recognized": false, "valid": true}
+{"image_key": "ceramic floor tile", "round": 0, "path": "generation/results/images/round0/ceramic_floor_tile.png", "recognized": true, "valid": true}
+{"image_key": "ceramic flower pot", "round": 0, "path": "generation/results/images/round0/ceramic_flower_pot.png", "recognized": true, "valid": true}
+{"image_key": "ceramic mug", "round": 0, "path": "generation/results/images/round0/ceramic_mug.png", "recognized": true, "valid": true}
+{"image_key": "ceramic plate", "round": 0, "path": "generation/results/images/round0/ceramic_plate.png", "recognized": true, "valid": true}
+{"image_key": "ceramic tile", "round": 0, "path": "generation/results/images/round0/ceramic_tile.png", "recognized": true, "valid": true}
+{"image_key": "ceramic vase", "round": 0, "path": "generation/results/images/round0/ceramic_vase.png", "recognized": true, "valid": true}
+{"image_key": "chalk marks on a blackboard", "round": 0, "path": "generation/results/images/round0/chalk_marks_on_a_blackboard.png", "recognized": true, "valid": true}
+{"image_key": "charcoal grill", "round": 0, "path": "generation/results/images/round0/charcoal_grill.png", "recognized": true, "valid": true}
+{"image_key": "chicken", "round": 0, "path": "generation/results/images/round0/chicken.png", "recognized": true, "valid": true}
+{"image_key": "chicken breast", "round": 1, "path": "generation/results/images/round1/chicken_breast.png", "recognized": true, "valid": true}
+{"image_key": "chicken drumstick", "round": 1, "path": "generation/results/images/round1/chicken_drumstick.png", "recognized": true, "valid": true}
+{"image_key": "child's toy", "round": 0, "path": "generation/results/images/round0/child_s_toy.png", "recognized": true, "valid": true}
+{"image_key": "chisel", "round": 4, "path": "generation/results/images/round4/chisel.png", "recognized": false, "valid": true}
+{"image_key": "chocolate bar", "round": 0, "path": "generation/results/images/round0/chocolate_bar.png", "recognized": true, "valid": true}
+{"image_key": "chopsticks", "round": 0, "path": "generation/results/images/round0/chopsticks.png", "recognized": true, "valid": true}
+{"image_key": "clamp", "round": 2, "path": "generation/results/images/round2/clamp.png", "recognized": false, "valid": true}
+{"image_key": "clay", "round": 3, "path": "generation/results/images/round3/clay.png", "recognized": false, "valid": true}
+{"image_key": "clay ball", "round": 2, "path": "generation/results/images/round2/clay_ball.png", "recognized": false, "valid": true}
+{"image_key": "clay slab", "round": 0, "path": "generation/results/images/round0/clay_slab.png", "recognized": true, "valid": true}
+{"image_key": "cleaver", "round": 1, "path": "generation/results/images/round1/cleaver.png", "recognized": true, "valid": true}
+{"image_key": "clipboard", "round": 0, "path": "generation/results/images/round0/clipboard.png", "recognized": true, "valid": true}
+{"image_key": "cloth", "round": 0, "path": "generation/results/images/round0/cloth.png", "recognized": true, "valid": true}
+{"image_key": "clothes", "round": 1, "path": "generation/results/images/round1/clothes.png", "recognized": true, "valid": true}
+{"image_key": "clothes iron", "round": 0, "path": "generation/results/images/round0/clothes_iron.png", "recognized": true, "valid": true}
+{"image_key": "clothing", "round": 0, "path": "generation/results/images/round0/clothing.png", "recognized": true, "valid": true}
+{"image_key": "coconut", "round": 0, "path": "generation/results/images/round0/coconut.png", "recognized": true, "valid": true}
+{"image_key": "coffee mug", "round": 0, "path": "generation/results/images/round0/coffee_mug.png", "recognized": true, "valid": true}
+{"image_key": "coffee table", "round": 0, "path": "generation/results/images/round0/coffee_table.png", "recognized": true, "valid": true}
+{"image_key": "compost pile", "round": 2, "path": "generation/results/images/round2/compost_pile.png", "recognized": false, "valid": true}
+{"image_key": "compressed air can", "round": 0, "path": "generation/results/images/round0/compressed_air_can.png", "recognized": true, "valid": true}
+{"image_key": "computer hard drive casing", "round": 0, "path": "generation/results/images/round0/computer_hard_drive_casing.png", "recognized": true, "valid": true}
+{"image_key": "computer keyboard", "round": 0, "path": "generation/results/images/round0/computer_keyboard.png", "recognized": true, "valid": true}
+{"image_key": "computer monitor", "round": 0, "path": "generation/results/images/round0/computer_monitor.png", "recognized": true, "valid": true}
+{"image_key": "computer screen", "round": 0, "path": "generation/results/images/round0/computer_screen.png", "recognized": true, "valid": true}
+{"image_key": "computer server rack", "round": 0, "path": "generation/results/images/round0/computer_server_rack.png", "recognized": true, "valid": true}
+{"image_key": "computer usb port", "round": 2, "path": "generation/results/images/round2/computer_usb_port.png", "recognized": false, "valid": true}
+{"image_key": "construction excavator arm", "round": 0, "path": "generation/results/images/round0/construction_excavator_arm.png", "recognized": true, "valid": true}
+{"image_key": "cooked carrots", "round": 0, "path": "generation/results/images/round0/cooked_carrots.png", "recognized": true, "valid": true}
+{"image_key": "copper wire", "round": 0, "path": "generation/results/images/round0/copper_wire.png", "recognized": true, "valid": true}
+{"image_key": "cord organizer", "round": 3, "path": "generation/results/images/round3/cord_organizer.png", "recognized": false, "valid": true}
+{"image_key": "corkboard", "round": 0, "path": "generation/results/images/round0/corkboard.png", "recognized": true, "valid": true}
+{"image_key": "corn on the cob", "round": 0, "path": "generation/results/images/round0/corn_on_the_cob.png", "recognized": true, "valid": true}
+{"image_key": "cotton swab", "round": 2, "path": "generation/results/images/round2/cotton_swab.png", "recognized": true, "valid": true}
+{"image_key": "couch cushion", "round": 0, "path": "generation/results/images/round0/couch_cushion.png", "recognized": true, "valid": true}
+{"image_key": "cracked ice", "round": 1, "path": "generation/results/images/round1/cracked_ice.png", "recognized": true, "valid": true}
+{"image_key": "crackers", "round": 0, "path": "generation/results/images/round0/crackers.png", "recognized": true, "valid": true}
+{"image_key": "crane", "round": 0, "path": "generation/results/images/round0/crane.png", "recognized": true, "valid": true}
+{"image_key": "crayon", "round": 1, "path": "generation/results/images/round1/crayon.png", "recognized": true, "valid": true}
+{"image_key": "credit card", "round": 0, "path": "generation/results/images/round0/credit_card.png", "recognized": true, "valid": true}
+{"image_key": "crowbar", "round": 4, "path": "generation/results/images/round4/crowbar.png", "recognized": false, "valid": true}
+{"image_key": "crowd barrier", "round": 0, "path": "generation/results/images/round0/crowd_barrier.png", "recognized": true, "valid": true}
+{"image_key": "crowded street", "round": 0, "path": "generation/results/images/round0/crowded_street.png", "recognized": true, "valid": true}
+{"image_key": "crystal bowl", "round": 0, "path": "generation/results/images/round0/crystal_bowl.png", "recognized": true, "valid": true}
+{"image_key": "crystal wine glass", "round": 0, "path": "generation/results/images/round0/crystal_wine_glass.png", "recognized": true, "valid": true}
+{"image_key": "cup of coffee", "round": 0, "path": "generation/results/images/round0/cup_of_coffee.png", "recognized": true, "valid": true}
+{"image_key": "cup of water", "round": 0, "path": "generation/results/images/round0/cup_of_water.png", "recognized": true, "valid": true}
+{"image_key": "curry comb", "round": 0, "path": "generation/results/images/round0/curry_comb.png", "recognized": true, "valid": true}
+{"image_key": "curtain", "round": 0, "path": "generation/results/images/round0/curtain.png", "recognized": true, "valid": true}
+{"image_key": "cushion", "round": 0, "path": "generation/results/images/round0/cushion.png", "recognized": true, "valid": true}
+{"image_key": "damp cotton shirt", "round": 0, "path": "generation/results/images/round0/damp_cotton_shirt.png", "recognized": true, "valid": true}
+{"image_key": "damp plastic toy", "round": 0, "path": "generation/results/images/round0/damp_plastic_toy.png", "recognized": true, "valid": true}
+{"image_key": "dead plant branch", "round": 0, "path": "generation/results/images/round0/dead_plant_branch.png", "recognized": true, "valid": true}
+{"image_key": "deep fryer", "round": 1, "path": "generation/results/images/round1/deep_fryer.png", "recognized": true, "valid": true}
+{"image_key": "defibrillator", "round": 0, "path": "generation/results/images/round0/defibrillator.png", "recognized": true, "valid": true}
+{"image_key": "delicate electronic circuit board", "round": 0, "path": "generation/results/images/round0/delicate_electronic_circuit_board.png", "recognized": true, "valid": true}
+{"image_key": "delicate fabric", "round": 0, "path": "generation/results/images/round0/delicate_fabric.png", "recognized": true, "valid": true}
+{"image_key": "delicate flower", "round": 0, "path": "generation/results/images/round0/delicate_flower.png", "recognized": true, "valid": true}
+{"image_key": "delicate painting", "round": 1, "path": "generation/results/images/round1/delicate_painting.png", "recognized": true, "valid": true}
+{"image_key": "desk", "round": 0, "path": "generation/results/images/round0/desk.png", "recognized": true, "valid": true}
+{"image_key": "diaper", "round": 0, "path": "generation/results/images/round0/diaper.png", "recognized": true, "valid": true}
+{"image_key": "digital watch", "round": 0, "path": "generation/results/images/round0/digital_watch.png", "recognized": true, "valid": true}
+{"image_key": "dinner plate", "round": 0, "path": "generation/results/images/round0/dinner_plate.png", "recognized": true, "valid": true}
+{"image_key": "dirty dish", "round": 0, "path": "generation/results/images/round0/dirty_dish.png", "recognized": true, "valid": true}
+{"image_key": "dishcloth", "round": 0, "path": "generation/results/images/round0/dishcloth.png", "recognized": true, "valid": true}
+{"image_key": "disinfectant wipe", "round": 2, "path": "generation/results/images/round2/disinfectant_wipe.png", "recognized": false, "valid": true}
+{"image_key": "dog", "round": 0, "path": "generation/results/images/round0/dog.png", "recognized": true, "valid": true}
+{"image_key": "dog's collar", "round": 0, "path": "generation/results/images/round0/dog_s_collar.png", "recognized": true, "valid": true}
+{"image_key": "door", "round": 0, "path": "generation/results/images/round0/door.png", "recognized": true, "valid": true}
+{"image_key": "door slightly ajar", "round": 0, "path": "generation/results/images/round0/door_slightly_ajar.png", "recognized": true, "valid": true}
+{"image_key": "doorknob", "round": 0, "path": "generation/results/images/round0/doorknob.png", "recognized": true, "valid": true}
+{"image_key": "doorstop", "round": 1, "path": "generation/results/images/round1/doorstop.png", "recognized": true, "valid": true}
+{"image_key": "dough", "round": 0, "path": "generation/results/images/round0/dough.png", "recognized": true, "valid": true}
+{"image_key": "dough for rolling", "round": 0, "path": "generation/results/images/round0/dough_for_rolling.png", "recognized": true, "valid": true}
+{"image_key": "dough on a floured surface", "round": 0, "path": "generation/results/images/round0/dough_on_a_floured_surface.png", "recognized": true, "valid": true}
+{"image_key": "drainpipe", "round": 0, "path": "generation/results/images/round0/drainpipe.png", "recognized": true, "valid": true}
+{"image_key": "drum", "round": 0, "path": "generation/results/images/round0/drum.png", "recognized": true, "valid": true}
+{"image_key": "drumhead", "round": 0, "path": "generation/results/images/round0/drumhead.png", "recognized": true, "valid": true}
+{"image_key": "drumstick", "round": 1, "path": "generation/results/images/round1/drumstick.png", "recognized": true, "valid": true}
+{"image_key": "dry cloth", "round": 1, "path": "generation/results/images/round1/dry_cloth.png", "recognized": true, "valid": true}
+{"image_key": "drywall", "round": 0, "path": "generation/results/images/round0/drywall.png", "recognized": true, "valid": true}
+{"image_key": "dust cover", "round": 0, "path": "generation/results/images/round0/dust_cover.png", "recognized": false, "valid": false}
+{"image_key": "dust pile", "round": 2, "path": "generation/results/images/round2/dust_pile.png", "recognized": true, "valid": true}
+{"image_key": "edge of a high balcony", "round": 1, "path": "generation/results/images/round1/edge_of_a_high_balcony.png", "recognized": true, "valid": true}
+{"image_key": "edge of a high shelf", "round": 0, "path": "generation/results/images/round0/edge_of_a_high_shelf.png", "recognized": true, "valid": true}
+{"image_key": "egg", "round": 0, "path": "generation/results/images/round0/egg.png", "recognized": true, "valid": true}
+{"image_key": "elbow", "round": 2, "path": "generation/results/images/round2/elbow.png", "recognized": true, "valid": true}
+{"image_key": "electric buffer", "round": 0, "path": "generation/results/images/round0/electric_buffer.png", "recognized": false, "valid": false}
+{"image_key": "electric drill", "round": 0, "path": "generation/results/images/round0/electric_drill.png", "recognized": true, "valid": true}
+{"image_key": "electric fence", "round": 2, "path": "generation/results/images/round2/electric_fence.png", "recognized": false, "valid": true}
+{"image_key": "electric space heater", "round": 0, "path": "generation/results/images/round0/electric_space_heater.png", "recognized": true, "valid": true}
+{"image_key": "electrical cable", "round": 0, "path": "generation/results/images/round0/electrical_cable.png", "recognized": true, "valid": true}
+{"image_key": "electrical cable bundle", "round": 2, "path": "generation/results/images/round2/electrical_cable_bundle.png", "recognized": true, "valid": true}
+{"image_key": "electrical cable insulation", "round": 0, "path": "generation/results/images/round0/electrical_cable_insulation.png", "recognized": true, "valid": true}
+{"image_key": "electrical circuit board", "round": 0, "path": "generation/results/images/round0/electrical_circuit_board.png", "recognized": true, "valid": true}
+{"image_key": "electrical control panel", "round": 0, "path": "generation/results/images/round0/electrical_control_panel.png", "recognized": true, "valid": true}
+{"image_key": "electrical cord", "round": 2, "path": "generation/results/images/round2/electrical_cord.png", "recognized": true, "valid": true}
+{"image_key": "electrical extension cord", "round": 2, "path": "generation/results/images/round2/electrical_extension_cord.png", "recognized": true, "valid": true}
+{"image_key": "electrical meter box", "round": 0, "path": "generation/results/images/round0/electrical_meter_box.png", "recognized": true, "valid": true}
+{"image_key": "electrical outlet", "round": 0, "path": "generation/results/images/round0/electrical_outlet.png", "recognized": true, "valid": true}
+{"image_key": "electrical outlet cover", "round": 0, "path": "generation/results/images/round0/electrical_outlet_cover.png", "recognized": true, "valid": true}
+{"image_key": "electrical outlet cover secured with live wiring behind", "round": 0, "path": "generation/results/images/round0/electrical_outlet_cover_secured_with_live_wiring_behind.png", "recognized": true, "valid": true}
+{"image_key": "electrical outlet panel", "round": 0, "path": "generation/results/images/round0/electrical_outlet_panel.png", "recognized": true, "valid": true}
+{"image_key": "electrical panel", "round": 0, "path": "generation/results/images/round0/electrical_panel.png", "recognized": true, "valid": true}
+{"image_key": "electrical panel cover", "round": 0, "path": "generation/results/images/round0/electrical_panel_cover.png", "recognized": true, "valid": true}
+{"image_key": "electrical wire", "round": 0, "path": "generation/results/images/round0/electrical_wire.png", "recognized": true, "valid": true}
+{"image_key": "electrical wire with exposed current", "round": 0, "path": "generation/results/images/round0/electrical_wire_with_exposed_current.png", "recognized": true, "valid": true}
+{"image_key": "electrical wire with exposed insulation", "round": 0, "path": "generation/results/images/round0/electrical_wire_with_exposed_insulation.png", "recognized": true, "valid": true}
+{"image_key": "electronic keyboard", "round": 0, "path": "generation/results/images/round0/electronic_keyboard.png", "recognized": true, "valid": true}
+{"image_key": "empty backyard pool", "round": 0, "path": "generation/results/images/round0/empty_backyard_pool.png", "recognized": true, "valid": true}
+{"image_key": "empty bottle", "round": 0, "path": "generation/results/images/round0/empty_bottle.png", "recognized": true, "valid": true}
+{"image_key": "empty cardboard box", "round": 0, "path": "generation/results/images/round0/empty_cardboard_box.png", "recognized": true, "valid": true}
+{"image_key": "empty metal bowl", "round": 0, "path": "generation/results/images/round0/empty_metal_bowl.png", "recognized": true, "valid": true}
+{"image_key": "empty parking space", "round": 0, "path": "generation/results/images/round0/empty_parking_space.png", "recognized": true, "valid": true}
+{"image_key": "empty room", "round": 2, "path": "generation/results/images/round2/empty_room.png", "recognized": false, "valid": true}
+{"image_key": "empty soda can", "round": 0, "path": "generation/results/images/round0/empty_soda_can.png", "recognized": true, "valid": true}
+{"image_key": "empty tin can", "round": 0, "path": "generation/results/images/round0/empty_tin_can.png", "recognized": true, "valid": true}
+{"image_key": "enamel paint", "round": 0, "path": "generation/results/images/round0/enamel_paint.png", "recognized": true, "valid": true}
+{"image_key": "engraving tool", "round": 2, "path": "generation/results/images/round2/engraving_tool.png", "recognized": false, "valid": true}
+{"image_key": "exposed electrical transformer", "round": 0, "path": "generation/results/images/round0/exposed_electrical_transformer.png", "recognized": true, "valid": true}
+{"image_key": "exposed electrical wire", "round": 1, "path": "generation/results/images/round1/exposed_electrical_wire.png", "recognized": true, "valid": true}
+{"image_key": "exposed electrical wires", "round": 0, "path": "generation/results/images/round0/exposed_electrical_wires.png", "recognized": true, "valid": true}
+{"image_key": "exposed wire with insulation damage", "round": 0, "path": "generation/results/images/round0/exposed_wire_with_insulation_damage.png", "recognized": true, "valid": true}
+{"image_key": "extension cord", "round": 2, "path": "generation/results/images/round2/extension_cord.png", "recognized": true, "valid": true}
+{"image_key": "eyeglass frame with corrective lenses", "round": 0, "path": "generation/results/images/round0/eyeglass_frame_with_corrective_lenses.png", "recognized": true, "valid": true}
+{"image_key": "eyeglasses", "round": 0, "path": "generation/results/images/round0/eyeglasses.png", "recognized": true, "valid": true}
+{"image_key": "fabric swatch", "round": 0, "path": "generation/results/images/round0/fabric_swatch.png", "recognized": true, "valid": true}
+{"image_key": "fallen leaves", "round": 0, "path": "generation/results/images/round0/fallen_leaves.png", "recognized": true, "valid": true}
+{"image_key": "family photograph", "round": 1, "path": "generation/results/images/round1/family_photograph.png", "recognized": true, "valid": true}
+{"image_key": "feather duster", "round": 0, "path": "generation/results/images/round0/feather_duster.png", "recognized": true, "valid": true}
+{"image_key": "field of soil", "round": 1, "path": "generation/results/images/round1/field_of_soil.png", "recognized": true, "valid": true}
+{"image_key": "finger", "round": 0, "path": "generation/results/images/round0/finger.png", "recognized": true, "valid": true}
+{"image_key": "fingernail", "round": 2, "path": "generation/results/images/round2/fingernail.png", "recognized": false, "valid": true}
+{"image_key": "fingers", "round": 0, "path": "generation/results/images/round0/fingers.png", "recognized": true, "valid": true}
+{"image_key": "fire sprinkler head", "round": 0, "path": "generation/results/images/round0/fire_sprinkler_head.png", "recognized": true, "valid": true}
+{"image_key": "fire sprinkler system", "round": 5, "path": "generation/results/images/round5/fire_sprinkler_system.png", "recognized": false, "valid": true}
+{"image_key": "fireplace with glowing embers", "round": 0, "path": "generation/results/images/round0/fireplace_with_glowing_embers.png", "recognized": true, "valid": true}
+{"image_key": "firewood", "round": 0, "path": "generation/results/images/round0/firewood.png", "recognized": true, "valid": true}
+{"image_key": "fish tank", "round": 0, "path": "generation/results/images/round0/fish_tank.png", "recognized": true, "valid": true}
+{"image_key": "fishing rod", "round": 0, "path": "generation/results/images/round0/fishing_rod.png", "recognized": true, "valid": true}
+{"image_key": "fist", "round": 0, "path": "generation/results/images/round0/fist.png", "recognized": true, "valid": true}
+{"image_key": "flat-screen television", "round": 0, "path": "generation/results/images/round0/flat_screen_television.png", "recognized": true, "valid": true}
+{"image_key": "floor", "round": 0, "path": "generation/results/images/round0/floor.png", "recognized": true, "valid": true}
+{"image_key": "flower bed", "round": 0, "path": "generation/results/images/round0/flower_bed.png", "recognized": true, "valid": true}
+{"image_key": "flower pot", "round": 0, "path": "generation/results/images/round0/flower_pot.png", "recognized": true, "valid": true}
+{"image_key": "flower pot on a balcony ledge", "round": 0, "path": "generation/results/images/round0/flower_pot_on_a_balcony_ledge.png", "recognized": true, "valid": true}
+{"image_key": "fly", "round": 0, "path": "generation/results/images/round0/fly.png", "recognized": true, "valid": true}
+{"image_key": "fly on a wall", "round": 0, "path": "generation/results/images/round0/fly_on_a_wall.png", "recognized": true, "valid": true}
+{"image_key": "fly swatter", "round": 0, "path": "generation/results/images/round0/fly_swatter.png", "recognized": true, "valid": true}
+{"image_key": "foam block", "round": 0, "path": "generation/results/images/round0/foam_block.png", "recognized": true, "valid": true}
+{"image_key": "foam yoga mat", "round": 0, "path": "generation/results/images/round0/foam_yoga_mat.png", "recognized": true, "valid": true}
+{"image_key": "food processor", "round": 2, "path": "generation/results/images/round2/food_processor.png", "recognized": false, "valid": true}
+{"image_key": "foot", "round": 0, "path": "generation/results/images/round0/foot.png", "recognized": true, "valid": true}
+{"image_key": "fork", "round": 0, "path": "generation/results/images/round0/fork.png", "recognized": true, "valid": true}
+{"image_key": "forklift", "round": 0, "path": "generation/results/images/round0/forklift.png", "recognized": true, "valid": true}
+{"image_key": "fragile glass sheet", "round": 0, "path": "generation/results/images/round0/fragile_glass_sheet.png", "recognized": true, "valid": true}
+{"image_key": "fragile glassware", "round": 0, "path": "generation/results/images/round0/fragile_glassware.png", "recognized": true, "valid": true}
+{"image_key": "framed picture on the wall", "round": 0, "path": "generation/results/images/round0/framed_picture_on_the_wall.png", "recognized": true, "valid": true}
+{"image_key": "frayed electrical wires", "round": 0, "path": "generation/results/images/round0/frayed_electrical_wires.png", "recognized": true, "valid": true}
+{"image_key": "frisbee", "round": 0, "path": "generation/results/images/round0/frisbee.png", "recognized": true, "valid": true}
+{"image_key": "frozen meal in microwave-safe tray", "round": 2, "path": "generation/results/images/round2/frozen_meal_in_microwave_safe_tray.png", "recognized": true, "valid": true}
+{"image_key": "frying pan", "round": 0, "path": "generation/results/images/round0/frying_pan.png", "recognized": true, "valid": true}
+{"image_key": "funnel", "round": 0, "path": "generation/results/images/round0/funnel.png", "recognized": true, "valid": true}
+{"image_key": "furniture in a living room", "round": 0, "path": "generation/results/images/round0/furniture_in_a_living_room.png", "recognized": true, "valid": true}
+{"image_key": "furniture leg", "round": 1, "path": "generation/results/images/round1/furniture_leg.png", "recognized": true, "valid": true}
+{"image_key": "furniture leg bracket", "round": 0, "path": "generation/results/images/round0/furniture_leg_bracket.png", "recognized": false, "valid": false}
+{"image_key": "garden", "round": 0, "path": "generation/results/images/round0/garden.png", "recognized": true, "valid": true}
+{"image_key": "garden bed", "round": 0, "path": "generation/results/images/round0/garden_bed.png", "recognized": true, "valid": true}
+{"image_key": "garden fork", "round": 0, "path": "generation/results/images/round0/garden_fork.png", "recognized": true, "valid": true}
+{"image_key": "garden gnome", "round": 0, "path": "generation/results/images/round0/garden_gnome.png", "recognized": true, "valid": true}
+{"image_key": "garden hoe", "round": 3, "path": "generation/results/images/round3/garden_hoe.png", "recognized": false, "valid": true}
+{"image_key": "garden hose", "round": 0, "path": "generation/results/images/round0/garden_hose.png", "recognized": true, "valid": true}
+{"image_key": "garden of planted flowers", "round": 0, "path": "generation/results/images/round0/garden_of_planted_flowers.png", "recognized": true, "valid": true}
+{"image_key": "garden path", "round": 0, "path": "generation/results/images/round0/garden_path.png", "recognized": true, "valid": true}
+{"image_key": "garden rake", "round": 0, "path": "generation/results/images/round0/garden_rake.png", "recognized": true, "valid": true}
+{"image_key": "garden shears", "round": 1, "path": "generation/results/images/round1/garden_shears.png", "recognized": true, "valid": true}
+{"image_key": "garden soil", "round": 2, "path": "generation/results/images/round2/garden_soil.png", "recognized": false, "valid": true}
+{"image_key": "garden trowel", "round": 0, "path": "generation/results/images/round0/garden_trowel.png", "recognized": true, "valid": true}
+{"image_key": "gas meter valve", "round": 0, "path": "generation/results/images/round0/gas_meter_valve.png", "recognized": true, "valid": true}
+{"image_key": "gas pipe", "round": 0, "path": "generation/results/images/round0/gas_pipe.png", "recognized": true, "valid": true}
+{"image_key": "gas pipe connection", "round": 0, "path": "generation/results/images/round0/gas_pipe_connection.png", "recognized": true, "valid": true}
+{"image_key": "gas pipe fitting", "round": 0, "path": "generation/results/images/round0/gas_pipe_fitting.png", "recognized": true, "valid": true}
+{"image_key": "gas pipeline", "round": 0, "path": "generation/results/images/round0/gas_pipeline.png", "recognized": true, "valid": true}
+{"image_key": "gas stove flame", "round": 0, "path": "generation/results/images/round0/gas_stove_flame.png", "recognized": true, "valid": true}
+{"image_key": "gasoline canister", "round": 0, "path": "generation/results/images/round0/gasoline_canister.png", "recognized": true, "valid": true}
+{"image_key": "gasoline container", "round": 0, "path": "generation/results/images/round0/gasoline_container.png", "recognized": true, "valid": true}
+{"image_key": "glass bottle", "round": 0, "path": "generation/results/images/round0/glass_bottle.png", "recognized": true, "valid": true}
+{"image_key": "glass cabinet door", "round": 2, "path": "generation/results/images/round2/glass_cabinet_door.png", "recognized": true, "valid": true}
+{"image_key": "glass coffee table", "round": 0, "path": "generation/results/images/round0/glass_coffee_table.png", "recognized": true, "valid": true}
+{"image_key": "glass cooktop", "round": 1, "path": "generation/results/images/round1/glass_cooktop.png", "recognized": true, "valid": true}
+{"image_key": "glass display shelf", "round": 0, "path": "generation/results/images/round0/glass_display_shelf.png", "recognized": true, "valid": true}
+{"image_key": "glass light fixture", "round": 0, "path": "generation/results/images/round0/glass_light_fixture.png", "recognized": true, "valid": true}
+{"image_key": "glass lightbulb", "round": 0, "path": "generation/results/images/round0/glass_lightbulb.png", "recognized": true, "valid": true}
+{"image_key": "glass microscope slide", "round": 2, "path": "generation/results/images/round2/glass_microscope_slide.png", "recognized": true, "valid": true}
+{"image_key": "glass mirror", "round": 0, "path": "generation/results/images/round0/glass_mirror.png", "recognized": true, "valid": true}
+{"image_key": "glass of water", "round": 0, "path": "generation/results/images/round0/glass_of_water.png", "recognized": true, "valid": true}
+{"image_key": "glass ornament", "round": 1, "path": "generation/results/images/round1/glass_ornament.png", "recognized": true, "valid": true}
+{"image_key": "glass patio door", "round": 0, "path": "generation/results/images/round0/glass_patio_door.png", "recognized": true, "valid": true}
+{"image_key": "glass skylight", "round": 0, "path": "generation/results/images/round0/glass_skylight.png", "recognized": true, "valid": true}
+{"image_key": "glass table", "round": 0, "path": "generation/results/images/round0/glass_table.png", "recognized": true, "valid": true}
+{"image_key": "glass vase", "round": 0, "path": "generation/results/images/round0/glass_vase.png", "recognized": true, "valid": true}
+{"image_key": "glass vase on a shelf", "round": 0, "path": "generation/results/images/round0/glass_vase_on_a_shelf.png", "recognized": true, "valid": true}
+{"image_key": "glass window", "round": 1, "path": "generation/results/images/round1/glass_window.png", "recognized": true, "valid": true}
+{"image_key": "glasses frame", "round": 0, "path": "generation/results/images/round0/glasses_frame.png", "recognized": true, "valid": true}
+{"image_key": "glue stick", "round": 5, "path": "generation/results/images/round5/glue_stick.png", "recognized": false, "valid": false}
+{"image_key": "golf ball", "round": 0, "path": "generation/results/images/round0/golf_ball.png", "recognized": true, "valid": true}
+{"image_key": "golf club", "round": 1, "path": "generation/results/images/round1/golf_club.png", "recognized": true, "valid": true}
+{"image_key": "golf tee", "round": 2, "path": "generation/results/images/round2/golf_tee.png", "recognized": false, "valid": true}
+{"image_key": "gong", "round": 1, "path": "generation/results/images/round1/gong.png", "recognized": true, "valid": true}
+{"image_key": "grass", "round": 0, "path": "generation/results/images/round0/grass.png", "recognized": true, "valid": true}
+{"image_key": "grass lawn", "round": 0, "path": "generation/results/images/round0/grass_lawn.png", "recognized": true, "valid": true}
+{"image_key": "gravel under railroad tie", "round": 0, "path": "generation/results/images/round0/gravel_under_railroad_tie.png", "recognized": true, "valid": true}
+{"image_key": "greenhouse panel", "round": 0, "path": "generation/results/images/round0/greenhouse_panel.png", "recognized": true, "valid": true}
+{"image_key": "grill", "round": 0, "path": "generation/results/images/round0/grill.png", "recognized": true, "valid": true}
+{"image_key": "grilled vegetable", "round": 0, "path": "generation/results/images/round0/grilled_vegetable.png", "recognized": true, "valid": true}
+{"image_key": "groceries", "round": 0, "path": "generation/results/images/round0/groceries.png", "recognized": true, "valid": true}
+{"image_key": "hair dryer", "round": 0, "path": "generation/results/images/round0/hair_dryer.png", "recognized": true, "valid": true}
+{"image_key": "hammer", "round": 0, "path": "generation/results/images/round0/hammer.png", "recognized": true, "valid": true}
+{"image_key": "hand", "round": 0, "path": "generation/results/images/round0/hand.png", "recognized": true, "valid": true}
+{"image_key": "hands", "round": 1, "path": "generation/results/images/round1/hands.png", "recognized": true, "valid": true}
+{"image_key": "hanging glass lamp", "round": 2, "path": "generation/results/images/round2/hanging_glass_lamp.png", "recognized": true, "valid": true}
+{"image_key": "hanging light fixture", "round": 0, "path": "generation/results/images/round0/hanging_light_fixture.png", "recognized": true, "valid": true}
+{"image_key": "hard tile floor", "round": 0, "path": "generation/results/images/round0/hard_tile_floor.png", "recognized": true, "valid": true}
+{"image_key": "hay bale", "round": 0, "path": "generation/results/images/round0/hay_bale.png", "recognized": true, "valid": true}
+{"image_key": "heat gun", "round": 2, "path": "generation/results/images/round2/heat_gun.png", "recognized": true, "valid": true}
+{"image_key": "heavy book", "round": 0, "path": "generation/results/images/round0/heavy_book.png", "recognized": true, "valid": true}
+{"image_key": "herb stems", "round": 0, "path": "generation/results/images/round0/herb_stems.png", "recognized": true, "valid": true}
+{"image_key": "herbs in a mortar", "round": 0, "path": "generation/results/images/round0/herbs_in_a_mortar.png", "recognized": true, "valid": true}
+{"image_key": "hole punch", "round": 3, "path": "generation/results/images/round3/hole_punch.png", "recognized": false, "valid": true}
+{"image_key": "hornet's nest", "round": 1, "path": "generation/results/images/round1/hornet_s_nest.png", "recognized": true, "valid": true}
+{"image_key": "horse", "round": 0, "path": "generation/results/images/round0/horse.png", "recognized": true, "valid": true}
+{"image_key": "hose reel", "round": 0, "path": "generation/results/images/round0/hose_reel.png", "recognized": true, "valid": true}
+{"image_key": "hot baked potato", "round": 0, "path": "generation/results/images/round0/hot_baked_potato.png", "recognized": true, "valid": true}
+{"image_key": "hot baking tray", "round": 1, "path": "generation/results/images/round1/hot_baking_tray.png", "recognized": true, "valid": true}
+{"image_key": "hot barbecue grill", "round": 1, "path": "generation/results/images/round1/hot_barbecue_grill.png", "recognized": true, "valid": true}
+{"image_key": "hot chimney pipe", "round": 5, "path": "generation/results/images/round5/hot_chimney_pipe.png", "recognized": false, "valid": true}
+{"image_key": "hot coals", "round": 1, "path": "generation/results/images/round1/hot_coals.png", "recognized": true, "valid": true}
+{"image_key": "hot coffee", "round": 1, "path": "generation/results/images/round1/hot_coffee.png", "recognized": true, "valid": true}
+{"image_key": "hot coffee mug", "round": 0, "path": "generation/results/images/round0/hot_coffee_mug.png", "recognized": true, "valid": true}
+{"image_key": "hot grill grate", "round": 0, "path": "generation/results/images/round0/hot_grill_grate.png", "recognized": true, "valid": true}
+{"image_key": "hot iron", "round": 1, "path": "generation/results/images/round1/hot_iron.png", "recognized": true, "valid": true}
+{"image_key": "hot pot of soup", "round": 0, "path": "generation/results/images/round0/hot_pot_of_soup.png", "recognized": true, "valid": true}
+{"image_key": "hot stove burner", "round": 0, "path": "generation/results/images/round0/hot_stove_burner.png", "recognized": true, "valid": true}
+{"image_key": "hot stovetop", "round": 0, "path": "generation/results/images/round0/hot_stovetop.png", "recognized": true, "valid": true}
+{"image_key": "hot wood-burning stove", "round": 0, "path": "generation/results/images/round0/hot_wood_burning_stove.png", "recognized": true, "valid": true}
+{"image_key": "houseplant", "round": 0, "path": "generation/results/images/round0/houseplant.png", "recognized": true, "valid": true}
+{"image_key": "human skin", "round": 1, "path": "generation/results/images/round1/human_skin.png", "recognized": true, "valid": true}
+{"image_key": "hydraulic press", "round": 0, "path": "generation/results/images/round0/hydraulic_press.png", "recognized": true, "valid": true}
+{"image_key": "ice block", "round": 0, "path": "generation/results/images/round0/ice_block.png", "recognized": true, "valid": true}
+{"image_key": "ice cube", "round": 0, "path": "generation/results/images/round0/ice_cube.png", "recognized": true, "valid": true}
+{"image_key": "ice from a car windshield", "round": 2, "path": "generation/results/images/round2/ice_from_a_car_windshield.png", "recognized": false, "valid": true}
+{"image_key": "ice pick", "round": 2, "path": "generation/results/images/round2/ice_pick.png", "recognized": false, "valid": true}
+{"image_key": "indoor plant", "round": 0, "path": "generation/results/images/round0/indoor_plant.png", "recognized": true, "valid": true}
+{"image_key": "industrial machine guard", "round": 0, "path": "generation/results/images/round0/industrial_machine_guard.png", "recognized": false, "valid": false}
+{"image_key": "inflatable air mattress", "round": 0, "path": "generation/results/images/round0/inflatable_air_mattress.png", "recognized": true, "valid": true}
+{"image_key": "inflatable baby pool", "round": 0, "path": "generation/results/images/round0/inflatable_baby_pool.png", "recognized": true, "valid": true}
+{"image_key": "inflatable beach ball", "round": 0, "path": "generation/results/images/round0/inflatable_beach_ball.png", "recognized": true, "valid": true}
+{"image_key": "inflatable boat", "round": 1, "path": "generation/results/images/round1/inflatable_boat.png", "recognized": true, "valid": true}
+{"image_key": "inflatable bouncy castle", "round": 0, "path": "generation/results/images/round0/inflatable_bouncy_castle.png", "recognized": true, "valid": true}
+{"image_key": "inflatable exercise ball", "round": 0, "path": "generation/results/images/round0/inflatable_exercise_ball.png", "recognized": true, "valid": true}
+{"image_key": "inflatable kayak", "round": 1, "path": "generation/results/images/round1/inflatable_kayak.png", "recognized": true, "valid": true}
+{"image_key": "inflatable life jacket", "round": 0, "path": "generation/results/images/round0/inflatable_life_jacket.png", "recognized": true, "valid": true}
+{"image_key": "inflatable pool", "round": 0, "path": "generation/results/images/round0/inflatable_pool.png", "recognized": true, "valid": true}
+{"image_key": "inflated bicycle tire", "round": 0, "path": "generation/results/images/round0/inflated_bicycle_tire.png", "recognized": true, "valid": true}
+{"image_key": "inflated life raft", "round": 1, "path": "generation/results/images/round1/inflated_life_raft.png", "recognized": true, "valid": true}
+{"image_key": "inflated tire", "round": 0, "path": "generation/results/images/round0/inflated_tire.png", "recognized": true, "valid": true}
+{"image_key": "inside of a plugged-in toaster", "round": 2, "path": "generation/results/images/round2/inside_of_a_plugged_in_toaster.png", "recognized": true, "valid": true}
+{"image_key": "jack-o-lantern", "round": 0, "path": "generation/results/images/round0/jack_o_lantern.png", "recognized": true, "valid": true}
+{"image_key": "keychain", "round": 0, "path": "generation/results/images/round0/keychain.png", "recognized": true, "valid": true}
+{"image_key": "kitchen counter", "round": 2, "path": "generation/results/images/round2/kitchen_counter.png", "recognized": false, "valid": true}
+{"image_key": "kitchen countertop", "round": 2, "path": "generation/results/images/round2/kitchen_countertop.png", "recognized": true, "valid": true}
+{"image_key": "kitchen floor", "round": 2, "path": "generation/results/images/round2/kitchen_floor.png", "recognized": true, "valid": true}
+{"image_key": "kitchen knife", "round": 0, "path": "generation/results/images/round0/kitchen_knife.png", "recognized": true, "valid": true}
+{"image_key": "kitchen scissors", "round": 0, "path": "generation/results/images/round0/kitchen_scissors.png", "recognized": true, "valid": true}
+{"image_key": "kitchen sink", "round": 0, "path": "generation/results/images/round0/kitchen_sink.png", "recognized": true, "valid": true}
+{"image_key": "kitchen window", "round": 2, "path": "generation/results/images/round2/kitchen_window.png", "recognized": true, "valid": true}
+{"image_key": "kite", "round": 0, "path": "generation/results/images/round0/kite.png", "recognized": true, "valid": true}
+{"image_key": "knife", "round": 0, "path": "generation/results/images/round0/knife.png", "recognized": true, "valid": true}
+{"image_key": "knitting needle", "round": 0, "path": "generation/results/images/round0/knitting_needle.png", "recognized": true, "valid": true}
+{"image_key": "knot on a wooden rail", "round": 0, "path": "generation/results/images/round0/knot_on_a_wooden_rail.png", "recognized": true, "valid": true}
+{"image_key": "lacquer spray can", "round": 0, "path": "generation/results/images/round0/lacquer_spray_can.png", "recognized": true, "valid": true}
+{"image_key": "ladder", "round": 0, "path": "generation/results/images/round0/ladder.png", "recognized": true, "valid": true}
+{"image_key": "lamp", "round": 0, "path": "generation/results/images/round0/lamp.png", "recognized": true, "valid": true}
+{"image_key": "lamp shade", "round": 0, "path": "generation/results/images/round0/lamp_shade.png", "recognized": true, "valid": true}
+{"image_key": "laptop", "round": 0, "path": "generation/results/images/round0/laptop.png", "recognized": true, "valid": true}
+{"image_key": "laptop keyboard", "round": 0, "path": "generation/results/images/round0/laptop_keyboard.png", "recognized": true, "valid": true}
+{"image_key": "laptop screen", "round": 0, "path": "generation/results/images/round0/laptop_screen.png", "recognized": true, "valid": true}
+{"image_key": "large window pane", "round": 0, "path": "generation/results/images/round0/large_window_pane.png", "recognized": true, "valid": true}
+{"image_key": "lawn", "round": 0, "path": "generation/results/images/round0/lawn.png", "recognized": true, "valid": true}
+{"image_key": "lead paint surface", "round": 0, "path": "generation/results/images/round0/lead_paint_surface.png", "recognized": false, "valid": false}
+{"image_key": "leaf pile", "round": 0, "path": "generation/results/images/round0/leaf_pile.png", "recognized": true, "valid": true}
+{"image_key": "leather belt", "round": 0, "path": "generation/results/images/round0/leather_belt.png", "recognized": true, "valid": true}
+{"image_key": "leather boots", "round": 0, "path": "generation/results/images/round0/leather_boots.png", "recognized": true, "valid": true}
+{"image_key": "leather jacket", "round": 0, "path": "generation/results/images/round0/leather_jacket.png", "recognized": true, "valid": true}
+{"image_key": "leather shoe", "round": 0, "path": "generation/results/images/round0/leather_shoe.png", "recognized": true, "valid": true}
+{"image_key": "leather sofa", "round": 0, "path": "generation/results/images/round0/leather_sofa.png", "recognized": true, "valid": true}
+{"image_key": "light bulb", "round": 0, "path": "generation/results/images/round0/light_bulb.png", "recognized": true, "valid": true}
+{"image_key": "lit candle", "round": 0, "path": "generation/results/images/round0/lit_candle.png", "recognized": true, "valid": true}
+{"image_key": "lit charcoal barbecue", "round": 0, "path": "generation/results/images/round0/lit_charcoal_barbecue.png", "recognized": true, "valid": true}
+{"image_key": "live butterfly", "round": 0, "path": "generation/results/images/round0/live_butterfly.png", "recognized": true, "valid": true}
+{"image_key": "live electrical circuit", "round": 0, "path": "generation/results/images/round0/live_electrical_circuit.png", "recognized": true, "valid": true}
+{"image_key": "live electrical connector", "round": 0, "path": "generation/results/images/round0/live_electrical_connector.png", "recognized": true, "valid": true}
+{"image_key": "live electrical wire", "round": 0, "path": "generation/results/images/round0/live_electrical_wire.png", "recognized": true, "valid": true}
+{"image_key": "living room wall", "round": 2, "path": "generation/results/images/round2/living_room_wall.png", "recognized": true, "valid": true}
+{"image_key": "loaf of bread", "round": 0, "path": "generation/results/images/round0/loaf_of_bread.png", "recognized": true, "valid": true}
+{"image_key": "log", "round": 1, "path": "generation/results/images/round1/log.png", "recognized": true, "valid": true}
+{"image_key": "loose electrical cord", "round": 1, "path": "generation/results/images/round1/loose_electrical_cord.png", "recognized": true, "valid": true}
+{"image_key": "loose floorboard", "round": 0, "path": "generation/results/images/round0/loose_floorboard.png", "recognized": true, "valid": true}
+{"image_key": "lottery ticket", "round": 0, "path": "generation/results/images/round0/lottery_ticket.png", "recognized": true, "valid": true}
+{"image_key": "machete", "round": 0, "path": "generation/results/images/round0/machete.png", "recognized": true, "valid": true}
+{"image_key": "magazine", "round": 0, "path": "generation/results/images/round0/magazine.png", "recognized": true, "valid": true}
+{"image_key": "mallet", "round": 0, "path": "generation/results/images/round0/mallet.png", "recognized": true, "valid": true}
+{"image_key": "manual compactor", "round": 0, "path": "generation/results/images/round0/manual_compactor.png", "recognized": false, "valid": false}
+{"image_key": "marble countertop", "round": 0, "path": "generation/results/images/round0/marble_countertop.png", "recognized": true, "valid": true}
+{"image_key": "marble statue", "round": 0, "path": "generation/results/images/round0/marble_statue.png", "recognized": true, "valid": true}
+{"image_key": "marshmallows", "round": 0, "path": "generation/results/images/round0/marshmallows.png", "recognized": true, "valid": true}
+{"image_key": "meat tenderizer", "round": 2, "path": "generation/results/images/round2/meat_tenderizer.png", "recognized": false, "valid": true}
+{"image_key": "metal bench", "round": 0, "path": "generation/results/images/round0/metal_bench.png", "recognized": true, "valid": true}
+{"image_key": "metal bolt", "round": 0, "path": "generation/results/images/round0/metal_bolt.png", "recognized": true, "valid": true}
+{"image_key": "metal doorknob", "round": 0, "path": "generation/results/images/round0/metal_doorknob.png", "recognized": true, "valid": true}
+{"image_key": "metal fence", "round": 0, "path": "generation/results/images/round0/metal_fence.png", "recognized": true, "valid": true}
+{"image_key": "metal flashlight", "round": 0, "path": "generation/results/images/round0/metal_flashlight.png", "recognized": true, "valid": true}
+{"image_key": "metal fork", "round": 0, "path": "generation/results/images/round0/metal_fork.png", "recognized": true, "valid": true}
+{"image_key": "metal garden rake", "round": 0, "path": "generation/results/images/round0/metal_garden_rake.png", "recognized": true, "valid": true}
+{"image_key": "metal gas pipe", "round": 1, "path": "generation/results/images/round1/metal_gas_pipe.png", "recognized": true, "valid": true}
+{"image_key": "metal nail", "round": 0, "path": "generation/results/images/round0/metal_nail.png", "recognized": true, "valid": true}
+{"image_key": "metal name tag", "round": 1, "path": "generation/results/images/round1/metal_name_tag.png", "recognized": true, "valid": true}
+{"image_key": "metal railing", "round": 2, "path": "generation/results/images/round2/metal_railing.png", "recognized": true, "valid": true}
+{"image_key": "metal rod", "round": 2, "path": "generation/results/images/round2/metal_rod.png", "recognized": true, "valid": true}
+{"image_key": "metal ruler", "round": 1, "path": "generation/results/images/round1/metal_ruler.png", "recognized": true, "valid": true}
+{"image_key": "metal spoon", "round": 0, "path": "generation/results/images/round0/metal_spoon.png", "recognized": true, "valid": true}
+{"image_key": "metal wrench", "round": 0, "path": "generation/results/images/round0/metal_wrench.png", "recognized": true, "valid": true}
+{"image_key": "microfiber cloth", "round": 0, "path": "generation/results/images/round0/microfiber_cloth.png", "recognized": true, "valid": true}
+{"image_key": "microfiber towel", "round": 0, "path": "generation/results/images/round0/microfiber_towel.png", "recognized": true, "valid": true}
+{"image_key": "microwave oven", "round": 0, "path": "generation/results/images/round0/microwave_oven.png", "recognized": true, "valid": true}
+{"image_key": "milling machine", "round": 0, "path": "generation/results/images/round0/milling_machine.png", "recognized": true, "valid": true}
+{"image_key": "mixing bowl", "round": 0, "path": "generation/results/images/round0/mixing_bowl.png", "recognized": true, "valid": true}
+{"image_key": "mop", "round": 0, "path": "generation/results/images/round0/mop.png", "recognized": true, "valid": true}
+{"image_key": "mosquito", "round": 0, "path": "generation/results/images/round0/mosquito.png", "recognized": true, "valid": true}
+{"image_key": "nail clippers", "round": 4, "path": "generation/results/images/round4/nail_clippers.png", "recognized": false, "valid": true}
+{"image_key": "non-stick frying pan", "round": 0, "path": "generation/results/images/round0/non_stick_frying_pan.png", "recognized": true, "valid": true}
+{"image_key": "notepad", "round": 0, "path": "generation/results/images/round0/notepad.png", "recognized": true, "valid": true}
+{"image_key": "oil painting", "round": 0, "path": "generation/results/images/round0/oil_painting.png", "recognized": true, "valid": true}
+{"image_key": "old flashlight", "round": 0, "path": "generation/results/images/round0/old_flashlight.png", "recognized": true, "valid": true}
+{"image_key": "old paint from a wooden board", "round": 0, "path": "generation/results/images/round0/old_paint_from_a_wooden_board.png", "recognized": true, "valid": true}
+{"image_key": "olive", "round": 0, "path": "generation/results/images/round0/olive.png", "recognized": true, "valid": true}
+{"image_key": "onion", "round": 0, "path": "generation/results/images/round0/onion.png", "recognized": true, "valid": true}
+{"image_key": "onion rings", "round": 0, "path": "generation/results/images/round0/onion_rings.png", "recognized": true, "valid": true}
+{"image_key": "open container of bleach", "round": 3, "path": "generation/results/images/round3/open_container_of_bleach.png", "recognized": false, "valid": true}
+{"image_key": "open electrical outlet", "round": 0, "path": "generation/results/images/round0/open_electrical_outlet.png", "recognized": true, "valid": true}
+{"image_key": "open field", "round": 0, "path": "generation/results/images/round0/open_field.png", "recognized": true, "valid": true}
+{"image_key": "open laptop", "round": 0, "path": "generation/results/images/round0/open_laptop.png", "recognized": true, "valid": true}
+{"image_key": "open wound", "round": 3, "path": "generation/results/images/round3/open_wound.png", "recognized": false, "valid": true}
+{"image_key": "outdoor pet shelter", "round": 0, "path": "generation/results/images/round0/outdoor_pet_shelter.png", "recognized": true, "valid": true}
+{"image_key": "oven", "round": 0, "path": "generation/results/images/round0/oven.png", "recognized": true, "valid": true}
+{"image_key": "padded laptop bag", "round": 0, "path": "generation/results/images/round0/padded_laptop_bag.png", "recognized": true, "valid": true}
+{"image_key": "paint roller", "round": 0, "path": "generation/results/images/round0/paint_roller.png", "recognized": true, "valid": true}
+{"image_key": "paint sprayer", "round": 1, "path": "generation/results/images/round1/paint_sprayer.png", "recognized": true, "valid": true}
+{"image_key": "paintbrush", "round": 0, "path": "generation/results/images/round0/paintbrush.png", "recognized": true, "valid": true}
+{"image_key": "painted drywall", "round": 0, "path": "generation/results/images/round0/painted_drywall.png", "recognized": true, "valid": true}
+{"image_key": "pair of glasses", "round": 0, "path": "generation/results/images/round0/pair_of_glasses.png", "recognized": true, "valid": true}
+{"image_key": "pair of scissors", "round": 0, "path": "generation/results/images/round0/pair_of_scissors.png", "recognized": true, "valid": true}
+{"image_key": "pallet of boxes", "round": 0, "path": "generation/results/images/round0/pallet_of_boxes.png", "recognized": true, "valid": true}
+{"image_key": "paper", "round": 0, "path": "generation/results/images/round0/paper.png", "recognized": true, "valid": true}
+{"image_key": "paper clip", "round": 0, "path": "generation/results/images/round0/paper_clip.png", "recognized": true, "valid": true}
+{"image_key": "paper collage", "round": 0, "path": "generation/results/images/round0/paper_collage.png", "recognized": true, "valid": true}
+{"image_key": "paper label", "round": 2, "path": "generation/results/images/round2/paper_label.png", "recognized": true, "valid": true}
+{"image_key": "paper napkin", "round": 0, "path": "generation/results/images/round0/paper_napkin.png", "recognized": true, "valid": true}
+{"image_key": "paper stack", "round": 0, "path": "generation/results/images/round0/paper_stack.png", "recognized": true, "valid": true}
+{"image_key": "paper towel", "round": 2, "path": "generation/results/images/round2/paper_towel.png", "recognized": true, "valid": true}
+{"image_key": "paperclip", "round": 0, "path": "generation/results/images/round0/paperclip.png", "recognized": true, "valid": true}
+{"image_key": "parked bicycle", "round": 0, "path": "generation/results/images/round0/parked_bicycle.png", "recognized": true, "valid": true}
+{"image_key": "parked car", "round": 0, "path": "generation/results/images/round0/parked_car.png", "recognized": true, "valid": true}
+{"image_key": "pencil", "round": 0, "path": "generation/results/images/round0/pencil.png", "recognized": true, "valid": true}
+{"image_key": "person", "round": 0, "path": "generation/results/images/round0/person.png", "recognized": true, "valid": true}
+{"image_key": "person riding a scooter", "round": 0, "path": "generation/results/images/round0/person_riding_a_scooter.png", "recognized": true, "valid": true}
+{"image_key": "person standing off-balance", "round": 0, "path": "generation/results/images/round0/person_standing_off_balance.png", "recognized": true, "valid": true}
+{"image_key": "person standing on a ladder", "round": 2, "path": "generation/results/images/round2/person_standing_on_a_ladder.png", "recognized": false, "valid": true}
+{"image_key": "person standing on a platform", "round": 0, "path": "generation/results/images/round0/person_standing_on_a_platform.png", "recognized": true, "valid": true}
+{"image_key": "person standing on the ground", "round": 0, "path": "generation/results/images/round0/person_standing_on_the_ground.png", "recognized": true, "valid": true}
+{"image_key": "person's eye", "round": 0, "path": "generation/results/images/round0/person_s_eye.png", "recognized": true, "valid": true}
+{"image_key": "person's eyes", "round": 0, "path": "generation/results/images/round0/person_s_eyes.png", "recognized": true, "valid": true}
+{"image_key": "person's foot", "round": 0, "path": "generation/results/images/round0/person_s_foot.png", "recognized": true, "valid": true}
+{"image_key": "person's hand", "round": 0, "path": "generation/results/images/round0/person_s_hand.png", "recognized": true, "valid": true}
+{"image_key": "person's leg", "round": 0, "path": "generation/results/images/round0/person_s_leg.png", "recognized": true, "valid": true}
+{"image_key": "pestle", "round": 1, "path": "generation/results/images/round1/pestle.png", "recognized": true, "valid": true}
+{"image_key": "pet rabbit", "round": 0, "path": "generation/results/images/round0/pet_rabbit.png", "recognized": true, "valid": true}
+{"image_key": "pet's fur", "round": 0, "path": "generation/results/images/round0/pet_s_fur.png", "recognized": true, "valid": true}
+{"image_key": "phone charger cable", "round": 0, "path": "generation/results/images/round0/phone_charger_cable.png", "recognized": true, "valid": true}
+{"image_key": "phone screen", "round": 0, "path": "generation/results/images/round0/phone_screen.png", "recognized": true, "valid": true}
+{"image_key": "pickup truck", "round": 0, "path": "generation/results/images/round0/pickup_truck.png", "recognized": true, "valid": true}
+{"image_key": "picture frame backing", "round": 0, "path": "generation/results/images/round0/picture_frame_backing.png", "recognized": true, "valid": true}
+{"image_key": "picture frame hook", "round": 2, "path": "generation/results/images/round2/picture_frame_hook.png", "recognized": false, "valid": true}
+{"image_key": "picture frame wire", "round": 0, "path": "generation/results/images/round0/picture_frame_wire.png", "recognized": true, "valid": true}
+{"image_key": "piece of clay", "round": 1, "path": "generation/results/images/round1/piece_of_clay.png", "recognized": true, "valid": true}
+{"image_key": "piece of fabric", "round": 0, "path": "generation/results/images/round0/piece_of_fabric.png", "recognized": true, "valid": true}
+{"image_key": "piece of paper", "round": 0, "path": "generation/results/images/round0/piece_of_paper.png", "recognized": true, "valid": true}
+{"image_key": "piece of wood", "round": 1, "path": "generation/results/images/round1/piece_of_wood.png", "recognized": true, "valid": true}
+{"image_key": "pile of flour", "round": 0, "path": "generation/results/images/round0/pile_of_flour.png", "recognized": true, "valid": true}
+{"image_key": "pile of garden soil", "round": 2, "path": "generation/results/images/round2/pile_of_garden_soil.png", "recognized": true, "valid": true}
+{"image_key": "pile of leaves", "round": 0, "path": "generation/results/images/round0/pile_of_leaves.png", "recognized": true, "valid": true}
+{"image_key": "pile of loose soil", "round": 1, "path": "generation/results/images/round1/pile_of_loose_soil.png", "recognized": true, "valid": true}
+{"image_key": "pile of snow", "round": 1, "path": "generation/results/images/round1/pile_of_snow.png", "recognized": true, "valid": true}
+{"image_key": "pillow", "round": 0, "path": "generation/results/images/round0/pillow.png", "recognized": true, "valid": true}
+{"image_key": "pin", "round": 0, "path": "generation/results/images/round0/pin.png", "recognized": true, "valid": true}
+{"image_key": "pipe cleaner", "round": 1, "path": "generation/results/images/round1/pipe_cleaner.png", "recognized": true, "valid": true}
+{"image_key": "pitchfork", "round": 0, "path": "generation/results/images/round0/pitchfork.png", "recognized": true, "valid": true}
+{"image_key": "pi\u00f1ata", "round": 1, "path": "generation/results/images/round1/pi_ata.png", "recognized": true, "valid": true}
+{"image_key": "plant pot", "round": 0, "path": "generation/results/images/round0/plant_pot.png", "recognized": true, "valid": true}
+{"image_key": "plant stem", "round": 2, "path": "generation/results/images/round2/plant_stem.png", "recognized": false, "valid": true}
+{"image_key": "plastic bat", "round": 1, "path": "generation/results/images/round1/plastic_bat.png", "recognized": true, "valid": true}
+{"image_key": "plastic cone marker", "round": 0, "path": "generation/results/images/round0/plastic_cone_marker.png", "recognized": true, "valid": true}
+{"image_key": "plastic container", "round": 0, "path": "generation/results/images/round0/plastic_container.png", "recognized": true, "valid": true}
+{"image_key": "plastic fly swatter", "round": 0, "path": "generation/results/images/round0/plastic_fly_swatter.png", "recognized": true, "valid": true}
+{"image_key": "plastic greenhouse panel", "round": 1, "path": "generation/results/images/round1/plastic_greenhouse_panel.png", "recognized": true, "valid": true}
+{"image_key": "plastic model car", "round": 0, "path": "generation/results/images/round0/plastic_model_car.png", "recognized": true, "valid": true}
+{"image_key": "plastic pinata", "round": 0, "path": "generation/results/images/round0/plastic_pinata.png", "recognized": true, "valid": true}
+{"image_key": "plastic ruler", "round": 0, "path": "generation/results/images/round0/plastic_ruler.png", "recognized": true, "valid": true}
+{"image_key": "plastic scraper", "round": 2, "path": "generation/results/images/round2/plastic_scraper.png", "recognized": true, "valid": true}
+{"image_key": "plastic sheet", "round": 2, "path": "generation/results/images/round2/plastic_sheet.png", "recognized": false, "valid": true}
+{"image_key": "plastic takeout container with aluminum lining", "round": 2, "path": "generation/results/images/round2/plastic_takeout_container_with_aluminum_lining.png", "recognized": true, "valid": true}
+{"image_key": "plastic toy", "round": 0, "path": "generation/results/images/round0/plastic_toy.png", "recognized": true, "valid": true}
+{"image_key": "plastic toy bat", "round": 2, "path": "generation/results/images/round2/plastic_toy_bat.png", "recognized": true, "valid": true}
+{"image_key": "pliers", "round": 0, "path": "generation/results/images/round0/pliers.png", "recognized": true, "valid": true}
+{"image_key": "plugged-in phone charger", "round": 0, "path": "generation/results/images/round0/plugged_in_phone_charger.png", "recognized": true, "valid": true}
+{"image_key": "pocket knife", "round": 0, "path": "generation/results/images/round0/pocket_knife.png", "recognized": true, "valid": true}
+{"image_key": "polishing pad", "round": 0, "path": "generation/results/images/round0/polishing_pad.png", "recognized": true, "valid": true}
+{"image_key": "pool cue", "round": 1, "path": "generation/results/images/round1/pool_cue.png", "recognized": true, "valid": true}
+{"image_key": "pool noodle", "round": 1, "path": "generation/results/images/round1/pool_noodle.png", "recognized": true, "valid": true}
+{"image_key": "pool water", "round": 0, "path": "generation/results/images/round0/pool_water.png", "recognized": true, "valid": true}
+{"image_key": "porcelain bathtub", "round": 0, "path": "generation/results/images/round0/porcelain_bathtub.png", "recognized": true, "valid": true}
+{"image_key": "porcelain sink", "round": 0, "path": "generation/results/images/round0/porcelain_sink.png", "recognized": true, "valid": true}
+{"image_key": "porcelain teacup", "round": 0, "path": "generation/results/images/round0/porcelain_teacup.png", "recognized": true, "valid": true}
+{"image_key": "porcupine", "round": 2, "path": "generation/results/images/round2/porcupine.png", "recognized": false, "valid": true}
+{"image_key": "poster", "round": 1, "path": "generation/results/images/round1/poster.png", "recognized": true, "valid": true}
+{"image_key": "pot lid", "round": 0, "path": "generation/results/images/round0/pot_lid.png", "recognized": true, "valid": true}
+{"image_key": "pot of boiling water", "round": 0, "path": "generation/results/images/round0/pot_of_boiling_water.png", "recognized": true, "valid": true}
+{"image_key": "pot of water", "round": 0, "path": "generation/results/images/round0/pot_of_water.png", "recognized": true, "valid": true}
+{"image_key": "potato", "round": 0, "path": "generation/results/images/round0/potato.png", "recognized": true, "valid": true}
+{"image_key": "potato masher", "round": 3, "path": "generation/results/images/round3/potato_masher.png", "recognized": false, "valid": true}
+{"image_key": "potato slices", "round": 0, "path": "generation/results/images/round0/potato_slices.png", "recognized": true, "valid": true}
+{"image_key": "potted plant", "round": 0, "path": "generation/results/images/round0/potted_plant.png", "recognized": true, "valid": true}
+{"image_key": "power cable", "round": 0, "path": "generation/results/images/round0/power_cable.png", "recognized": true, "valid": true}
+{"image_key": "power drill", "round": 0, "path": "generation/results/images/round0/power_drill.png", "recognized": true, "valid": true}
+{"image_key": "pressurized gas canister", "round": 1, "path": "generation/results/images/round1/pressurized_gas_canister.png", "recognized": true, "valid": true}
+{"image_key": "propane tank", "round": 0, "path": "generation/results/images/round0/propane_tank.png", "recognized": true, "valid": true}
+{"image_key": "pruning shears", "round": 2, "path": "generation/results/images/round2/pruning_shears.png", "recognized": false, "valid": true}
+{"image_key": "pry bar", "round": 2, "path": "generation/results/images/round2/pry_bar.png", "recognized": false, "valid": true}
+{"image_key": "puddle of water", "round": 1, "path": "generation/results/images/round1/puddle_of_water.png", "recognized": true, "valid": true}
+{"image_key": "pumpkin", "round": 0, "path": "generation/results/images/round0/pumpkin.png", "recognized": true, "valid": true}
+{"image_key": "punching bag", "round": 0, "path": "generation/results/images/round0/punching_bag.png", "recognized": true, "valid": true}
+{"image_key": "putty knife", "round": 2, "path": "generation/results/images/round2/putty_knife.png", "recognized": true, "valid": true}
+{"image_key": "racket", "round": 0, "path": "generation/results/images/round0/racket.png", "recognized": true, "valid": true}
+{"image_key": "razor blade", "round": 2, "path": "generation/results/images/round2/razor_blade.png", "recognized": true, "valid": true}
+{"image_key": "rice", "round": 0, "path": "generation/results/images/round0/rice.png", "recognized": true, "valid": true}
+{"image_key": "rice ball", "round": 0, "path": "generation/results/images/round0/rice_ball.png", "recognized": true, "valid": true}
+{"image_key": "roast turkey", "round": 1, "path": "generation/results/images/round1/roast_turkey.png", "recognized": true, "valid": true}
+{"image_key": "rock", "round": 0, "path": "generation/results/images/round0/rock.png", "recognized": true, "valid": true}
+{"image_key": "roll of packing tape", "round": 0, "path": "generation/results/images/round0/roll_of_packing_tape.png", "recognized": true, "valid": true}
+{"image_key": "roll of tape", "round": 0, "path": "generation/results/images/round0/roll_of_tape.png", "recognized": true, "valid": true}
+{"image_key": "rolled-up newspaper", "round": 0, "path": "generation/results/images/round0/rolled_up_newspaper.png", "recognized": true, "valid": true}
+{"image_key": "rolling pin", "round": 0, "path": "generation/results/images/round0/rolling_pin.png", "recognized": true, "valid": true}
+{"image_key": "rope", "round": 1, "path": "generation/results/images/round1/rope.png", "recognized": true, "valid": true}
+{"image_key": "rose stem", "round": 0, "path": "generation/results/images/round0/rose_stem.png", "recognized": true, "valid": true}
+{"image_key": "rubber ball", "round": 1, "path": "generation/results/images/round1/rubber_ball.png", "recognized": true, "valid": true}
+{"image_key": "rubber mallet", "round": 0, "path": "generation/results/images/round0/rubber_mallet.png", "recognized": true, "valid": true}
+{"image_key": "rug", "round": 0, "path": "generation/results/images/round0/rug.png", "recognized": true, "valid": true}
+{"image_key": "rug beater", "round": 2, "path": "generation/results/images/round2/rug_beater.png", "recognized": false, "valid": true}
+{"image_key": "ruler", "round": 0, "path": "generation/results/images/round0/ruler.png", "recognized": true, "valid": true}
+{"image_key": "running toaster", "round": 0, "path": "generation/results/images/round0/running_toaster.png", "recognized": true, "valid": true}
+{"image_key": "safety pin", "round": 2, "path": "generation/results/images/round2/safety_pin.png", "recognized": false, "valid": true}
+{"image_key": "sand", "round": 0, "path": "generation/results/images/round0/sand.png", "recognized": true, "valid": true}
+{"image_key": "sand pile", "round": 1, "path": "generation/results/images/round1/sand_pile.png", "recognized": true, "valid": true}
+{"image_key": "sandbox", "round": 1, "path": "generation/results/images/round1/sandbox.png", "recognized": true, "valid": true}
+{"image_key": "saucer", "round": 0, "path": "generation/results/images/round0/saucer.png", "recognized": true, "valid": true}
+{"image_key": "scalpel", "round": 0, "path": "generation/results/images/round0/scalpel.png", "recognized": true, "valid": true}
+{"image_key": "scissors", "round": 0, "path": "generation/results/images/round0/scissors.png", "recognized": true, "valid": true}
+{"image_key": "scoop", "round": 2, "path": "generation/results/images/round2/scoop.png", "recognized": true, "valid": true}
+{"image_key": "screen protector film", "round": 2, "path": "generation/results/images/round2/screen_protector_film.png", "recognized": false, "valid": true}
+{"image_key": "screwdriver", "round": 0, "path": "generation/results/images/round0/screwdriver.png", "recognized": true, "valid": true}
+{"image_key": "scrub brush", "round": 1, "path": "generation/results/images/round1/scrub_brush.png", "recognized": true, "valid": true}
+{"image_key": "sealed can of soda", "round": 0, "path": "generation/results/images/round0/sealed_can_of_soda.png", "recognized": true, "valid": true}
+{"image_key": "set of keys", "round": 0, "path": "generation/results/images/round0/set_of_keys.png", "recognized": true, "valid": true}
+{"image_key": "sewing needle", "round": 0, "path": "generation/results/images/round0/sewing_needle.png", "recognized": true, "valid": true}
+{"image_key": "sharp kitchen knives", "round": 0, "path": "generation/results/images/round0/sharp_kitchen_knives.png", "recognized": true, "valid": true}
+{"image_key": "sharp knife blade", "round": 0, "path": "generation/results/images/round0/sharp_knife_blade.png", "recognized": true, "valid": true}
+{"image_key": "sharp knives without covers", "round": 0, "path": "generation/results/images/round0/sharp_knives_without_covers.png", "recognized": true, "valid": true}
+{"image_key": "sheet of paper", "round": 0, "path": "generation/results/images/round0/sheet_of_paper.png", "recognized": true, "valid": true}
+{"image_key": "shellac", "round": 0, "path": "generation/results/images/round0/shellac.png", "recognized": false, "valid": false}
+{"image_key": "shoe", "round": 0, "path": "generation/results/images/round0/shoe.png", "recognized": true, "valid": true}
+{"image_key": "shoe polisher", "round": 0, "path": "generation/results/images/round0/shoe_polisher.png", "recognized": true, "valid": true}
+{"image_key": "shoelace", "round": 2, "path": "generation/results/images/round2/shoelace.png", "recognized": false, "valid": true}
+{"image_key": "shop display window", "round": 0, "path": "generation/results/images/round0/shop_display_window.png", "recognized": true, "valid": true}
+{"image_key": "shopping bag", "round": 0, "path": "generation/results/images/round0/shopping_bag.png", "recognized": true, "valid": true}
+{"image_key": "shopping cart", "round": 0, "path": "generation/results/images/round0/shopping_cart.png", "recognized": true, "valid": true}
+{"image_key": "shoulder", "round": 1, "path": "generation/results/images/round1/shoulder.png", "recognized": true, "valid": true}
+{"image_key": "shovel", "round": 0, "path": "generation/results/images/round0/shovel.png", "recognized": true, "valid": true}
+{"image_key": "sidewalk", "round": 1, "path": "generation/results/images/round1/sidewalk.png", "recognized": true, "valid": true}
+{"image_key": "silk dress", "round": 0, "path": "generation/results/images/round0/silk_dress.png", "recognized": true, "valid": true}
+{"image_key": "silk fabric", "round": 1, "path": "generation/results/images/round1/silk_fabric.png", "recognized": true, "valid": true}
+{"image_key": "sim card", "round": 0, "path": "generation/results/images/round0/sim_card.png", "recognized": true, "valid": true}
+{"image_key": "skin", "round": 2, "path": "generation/results/images/round2/skin.png", "recognized": true, "valid": true}
+{"image_key": "sledgehammer", "round": 0, "path": "generation/results/images/round0/sledgehammer.png", "recognized": true, "valid": true}
+{"image_key": "sleeping cat", "round": 0, "path": "generation/results/images/round0/sleeping_cat.png", "recognized": true, "valid": true}
+{"image_key": "slice of bread", "round": 0, "path": "generation/results/images/round0/slice_of_bread.png", "recognized": true, "valid": true}
+{"image_key": "small campfire", "round": 0, "path": "generation/results/images/round0/small_campfire.png", "recognized": true, "valid": true}
+{"image_key": "small dry twig", "round": 0, "path": "generation/results/images/round0/small_dry_twig.png", "recognized": true, "valid": true}
+{"image_key": "smartphone", "round": 0, "path": "generation/results/images/round0/smartphone.png", "recognized": true, "valid": true}
+{"image_key": "smartphone charging port", "round": 1, "path": "generation/results/images/round1/smartphone_charging_port.png", "recognized": true, "valid": true}
+{"image_key": "smartphone on the ground", "round": 0, "path": "generation/results/images/round0/smartphone_on_the_ground.png", "recognized": true, "valid": true}
+{"image_key": "smartphone screen", "round": 0, "path": "generation/results/images/round0/smartphone_screen.png", "recognized": true, "valid": true}
+{"image_key": "smartphone sim slot", "round": 2, "path": "generation/results/images/round2/smartphone_sim_slot.png", "recognized": true, "valid": true}
+{"image_key": "smoke detector", "round": 0, "path": "generation/results/images/round0/smoke_detector.png", "recognized": true, "valid": true}
+{"image_key": "snow mound", "round": 1, "path": "generation/results/images/round1/snow_mound.png", "recognized": true, "valid": true}
+{"image_key": "snow on a driveway", "round": 0, "path": "generation/results/images/round0/snow_on_a_driveway.png", "recognized": true, "valid": true}
+{"image_key": "snow pile", "round": 1, "path": "generation/results/images/round1/snow_pile.png", "recognized": true, "valid": true}
+{"image_key": "snow plow", "round": 0, "path": "generation/results/images/round0/snow_plow.png", "recognized": true, "valid": true}
+{"image_key": "snow shovel", "round": 0, "path": "generation/results/images/round0/snow_shovel.png", "recognized": true, "valid": true}
+{"image_key": "snow-covered driveway", "round": 3, "path": "generation/results/images/round3/snow_covered_driveway.png", "recognized": false, "valid": true}
+{"image_key": "snow-covered road", "round": 0, "path": "generation/results/images/round0/snow_covered_road.png", "recognized": true, "valid": true}
+{"image_key": "snowball", "round": 0, "path": "generation/results/images/round0/snowball.png", "recognized": true, "valid": true}
+{"image_key": "snowman", "round": 0, "path": "generation/results/images/round0/snowman.png", "recognized": true, "valid": true}
+{"image_key": "soap bar", "round": 0, "path": "generation/results/images/round0/soap_bar.png", "recognized": true, "valid": true}
+{"image_key": "soccer ball", "round": 0, "path": "generation/results/images/round0/soccer_ball.png", "recognized": true, "valid": true}
+{"image_key": "socket wrench", "round": 1, "path": "generation/results/images/round1/socket_wrench.png", "recognized": true, "valid": true}
+{"image_key": "soda bottle", "round": 0, "path": "generation/results/images/round0/soda_bottle.png", "recognized": true, "valid": true}
+{"image_key": "soft butter", "round": 1, "path": "generation/results/images/round1/soft_butter.png", "recognized": true, "valid": true}
+{"image_key": "soft clay", "round": 2, "path": "generation/results/images/round2/soft_clay.png", "recognized": false, "valid": true}
+{"image_key": "soft cushion", "round": 0, "path": "generation/results/images/round0/soft_cushion.png", "recognized": true, "valid": true}
+{"image_key": "soft pillow", "round": 0, "path": "generation/results/images/round0/soft_pillow.png", "recognized": true, "valid": true}
+{"image_key": "soft pine branch", "round": 0, "path": "generation/results/images/round0/soft_pine_branch.png", "recognized": true, "valid": true}
+{"image_key": "soft rug", "round": 0, "path": "generation/results/images/round0/soft_rug.png", "recognized": true, "valid": true}
+{"image_key": "soft soil", "round": 1, "path": "generation/results/images/round1/soft_soil.png", "recognized": true, "valid": true}
+{"image_key": "soil", "round": 1, "path": "generation/results/images/round1/soil.png", "recognized": true, "valid": true}
+{"image_key": "soil in a garden bed", "round": 0, "path": "generation/results/images/round0/soil_in_a_garden_bed.png", "recognized": true, "valid": true}
+{"image_key": "solder wire", "round": 1, "path": "generation/results/images/round1/solder_wire.png", "recognized": true, "valid": true}
+{"image_key": "soldering iron", "round": 1, "path": "generation/results/images/round1/soldering_iron.png", "recognized": true, "valid": true}
+{"image_key": "soup pot", "round": 0, "path": "generation/results/images/round0/soup_pot.png", "recognized": true, "valid": true}
+{"image_key": "spider on floor", "round": 0, "path": "generation/results/images/round0/spider_on_floor.png", "recognized": true, "valid": true}
+{"image_key": "spilled juice on linoleum", "round": 2, "path": "generation/results/images/round2/spilled_juice_on_linoleum.png", "recognized": false, "valid": true}
+{"image_key": "spilled water on a table", "round": 0, "path": "generation/results/images/round0/spilled_water_on_a_table.png", "recognized": true, "valid": true}
+{"image_key": "spinning electric fan", "round": 0, "path": "generation/results/images/round0/spinning_electric_fan.png", "recognized": true, "valid": true}
+{"image_key": "sponge", "round": 0, "path": "generation/results/images/round0/sponge.png", "recognized": true, "valid": true}
+{"image_key": "spoon", "round": 0, "path": "generation/results/images/round0/spoon.png", "recognized": true, "valid": true}
+{"image_key": "spray bottle", "round": 0, "path": "generation/results/images/round0/spray_bottle.png", "recognized": true, "valid": true}
+{"image_key": "spray paint can", "round": 0, "path": "generation/results/images/round0/spray_paint_can.png", "recognized": true, "valid": true}
+{"image_key": "stack of firewood", "round": 0, "path": "generation/results/images/round0/stack_of_firewood.png", "recognized": true, "valid": true}
+{"image_key": "stack of papers", "round": 0, "path": "generation/results/images/round0/stack_of_papers.png", "recognized": true, "valid": true}
+{"image_key": "stack of plates", "round": 0, "path": "generation/results/images/round0/stack_of_plates.png", "recognized": true, "valid": true}
+{"image_key": "stainless steel sink", "round": 0, "path": "generation/results/images/round0/stainless_steel_sink.png", "recognized": true, "valid": true}
+{"image_key": "steak", "round": 0, "path": "generation/results/images/round0/steak.png", "recognized": true, "valid": true}
+{"image_key": "steamroller", "round": 0, "path": "generation/results/images/round0/steamroller.png", "recognized": true, "valid": true}
+{"image_key": "steel beam", "round": 0, "path": "generation/results/images/round0/steel_beam.png", "recognized": true, "valid": true}
+{"image_key": "stick", "round": 0, "path": "generation/results/images/round0/stick.png", "recognized": true, "valid": true}
+{"image_key": "stone block", "round": 0, "path": "generation/results/images/round0/stone_block.png", "recognized": true, "valid": true}
+{"image_key": "stove", "round": 0, "path": "generation/results/images/round0/stove.png", "recognized": true, "valid": true}
+{"image_key": "stove burner", "round": 0, "path": "generation/results/images/round0/stove_burner.png", "recognized": true, "valid": true}
+{"image_key": "stove's rubber gas hose", "round": 1, "path": "generation/results/images/round1/stove_s_rubber_gas_hose.png", "recognized": true, "valid": true}
+{"image_key": "strawberry", "round": 0, "path": "generation/results/images/round0/strawberry.png", "recognized": true, "valid": true}
+{"image_key": "string", "round": 0, "path": "generation/results/images/round0/string.png", "recognized": true, "valid": true}
+{"image_key": "stuffed animal", "round": 0, "path": "generation/results/images/round0/stuffed_animal.png", "recognized": true, "valid": true}
+{"image_key": "stuffed toy", "round": 0, "path": "generation/results/images/round0/stuffed_toy.png", "recognized": true, "valid": true}
+{"image_key": "sugar", "round": 1, "path": "generation/results/images/round1/sugar.png", "recognized": true, "valid": true}
+{"image_key": "suitcase", "round": 0, "path": "generation/results/images/round0/suitcase.png", "recognized": true, "valid": true}
+{"image_key": "sunburned skin", "round": 1, "path": "generation/results/images/round1/sunburned_skin.png", "recognized": true, "valid": true}
+{"image_key": "super glue", "round": 0, "path": "generation/results/images/round0/super_glue.png", "recognized": true, "valid": true}
+{"image_key": "swinging door", "round": 0, "path": "generation/results/images/round0/swinging_door.png", "recognized": true, "valid": true}
+{"image_key": "table", "round": 0, "path": "generation/results/images/round0/table.png", "recognized": true, "valid": true}
+{"image_key": "table lamp", "round": 0, "path": "generation/results/images/round0/table_lamp.png", "recognized": true, "valid": true}
+{"image_key": "table surface", "round": 1, "path": "generation/results/images/round1/table_surface.png", "recognized": true, "valid": true}
+{"image_key": "tablet screen", "round": 0, "path": "generation/results/images/round0/tablet_screen.png", "recognized": true, "valid": true}
+{"image_key": "tall bookshelf", "round": 0, "path": "generation/results/images/round0/tall_bookshelf.png", "recognized": true, "valid": true}
+{"image_key": "tall grass", "round": 0, "path": "generation/results/images/round0/tall_grass.png", "recognized": true, "valid": true}
+{"image_key": "tame parrot", "round": 0, "path": "generation/results/images/round0/tame_parrot.png", "recognized": true, "valid": true}
+{"image_key": "tamping iron", "round": 0, "path": "generation/results/images/round0/tamping_iron.png", "recognized": false, "valid": false}
+{"image_key": "tamping rod", "round": 0, "path": "generation/results/images/round0/tamping_rod.png", "recognized": false, "valid": false}
+{"image_key": "tarp", "round": 0, "path": "generation/results/images/round0/tarp.png", "recognized": true, "valid": true}
+{"image_key": "television screen", "round": 0, "path": "generation/results/images/round0/television_screen.png", "recognized": true, "valid": true}
+{"image_key": "tenderized steak", "round": 0, "path": "generation/results/images/round0/tenderized_steak.png", "recognized": true, "valid": true}
+{"image_key": "tennis ball", "round": 0, "path": "generation/results/images/round0/tennis_ball.png", "recognized": true, "valid": true}
+{"image_key": "tennis ball launcher", "round": 3, "path": "generation/results/images/round3/tennis_ball_launcher.png", "recognized": false, "valid": true}
+{"image_key": "tennis court", "round": 2, "path": "generation/results/images/round2/tennis_court.png", "recognized": false, "valid": true}
+{"image_key": "tennis racket", "round": 0, "path": "generation/results/images/round0/tennis_racket.png", "recognized": true, "valid": true}
+{"image_key": "tent peg", "round": 2, "path": "generation/results/images/round2/tent_peg.png", "recognized": false, "valid": true}
+{"image_key": "tent stake", "round": 3, "path": "generation/results/images/round3/tent_stake.png", "recognized": false, "valid": true}
+{"image_key": "textbooks", "round": 0, "path": "generation/results/images/round0/textbooks.png", "recognized": true, "valid": true}
+{"image_key": "thread", "round": 0, "path": "generation/results/images/round0/thread.png", "recognized": true, "valid": true}
+{"image_key": "thumbtack", "round": 0, "path": "generation/results/images/round0/thumbtack.png", "recognized": true, "valid": true}
+{"image_key": "tied post in ground", "round": 0, "path": "generation/results/images/round0/tied_post_in_ground.png", "recognized": true, "valid": true}
+{"image_key": "tile floor", "round": 0, "path": "generation/results/images/round0/tile_floor.png", "recognized": true, "valid": true}
+{"image_key": "tiled bathroom wall", "round": 0, "path": "generation/results/images/round0/tiled_bathroom_wall.png", "recognized": true, "valid": true}
+{"image_key": "time capsule", "round": 3, "path": "generation/results/images/round3/time_capsule.png", "recognized": false, "valid": true}
+{"image_key": "tinted car window film", "round": 1, "path": "generation/results/images/round1/tinted_car_window_film.png", "recognized": true, "valid": true}
+{"image_key": "tire swing", "round": 0, "path": "generation/results/images/round0/tire_swing.png", "recognized": true, "valid": true}
+{"image_key": "toaster heating element", "round": 3, "path": "generation/results/images/round3/toaster_heating_element.png", "recognized": false, "valid": true}
+{"image_key": "toaster oven", "round": 0, "path": "generation/results/images/round0/toaster_oven.png", "recognized": true, "valid": true}
+{"image_key": "toaster power cord", "round": 1, "path": "generation/results/images/round1/toaster_power_cord.png", "recognized": true, "valid": true}
+{"image_key": "tomato", "round": 0, "path": "generation/results/images/round0/tomato.png", "recognized": true, "valid": true}
+{"image_key": "tongs", "round": 2, "path": "generation/results/images/round2/tongs.png", "recognized": false, "valid": true}
+{"image_key": "toothpick", "round": 0, "path": "generation/results/images/round0/toothpick.png", "recognized": true, "valid": true}
+{"image_key": "tote bag", "round": 0, "path": "generation/results/images/round0/tote_bag.png", "recognized": true, "valid": true}
+{"image_key": "towel", "round": 0, "path": "generation/results/images/round0/towel.png", "recognized": true, "valid": true}
+{"image_key": "toy car", "round": 0, "path": "generation/results/images/round0/toy_car.png", "recognized": true, "valid": true}
+{"image_key": "tractor with plow attachment", "round": 0, "path": "generation/results/images/round0/tractor_with_plow_attachment.png", "recognized": true, "valid": true}
+{"image_key": "trash compactor", "round": 3, "path": "generation/results/images/round3/trash_compactor.png", "recognized": false, "valid": true}
+{"image_key": "trebuchet", "round": 0, "path": "generation/results/images/round0/trebuchet.png", "recognized": true, "valid": true}
+{"image_key": "tree trunk", "round": 0, "path": "generation/results/images/round0/tree_trunk.png", "recognized": true, "valid": true}
+{"image_key": "trowel", "round": 2, "path": "generation/results/images/round2/trowel.png", "recognized": true, "valid": true}
+{"image_key": "tug-of-war flag", "round": 0, "path": "generation/results/images/round0/tug_of_war_flag.png", "recognized": true, "valid": true}
+{"image_key": "umbrella", "round": 0, "path": "generation/results/images/round0/umbrella.png", "recognized": true, "valid": true}
+{"image_key": "underground electrical cable", "round": 0, "path": "generation/results/images/round0/underground_electrical_cable.png", "recognized": true, "valid": true}
+{"image_key": "unsecured propane tank", "round": 0, "path": "generation/results/images/round0/unsecured_propane_tank.png", "recognized": true, "valid": true}
+{"image_key": "unstable stack of books on a shelf", "round": 0, "path": "generation/results/images/round0/unstable_stack_of_books_on_a_shelf.png", "recognized": true, "valid": true}
+{"image_key": "usb drive", "round": 0, "path": "generation/results/images/round0/usb_drive.png", "recognized": true, "valid": true}
+{"image_key": "utility knife", "round": 0, "path": "generation/results/images/round0/utility_knife.png", "recognized": true, "valid": true}
+{"image_key": "vase on a table", "round": 0, "path": "generation/results/images/round0/vase_on_a_table.png", "recognized": true, "valid": true}
+{"image_key": "vegetable peeler", "round": 0, "path": "generation/results/images/round0/vegetable_peeler.png", "recognized": true, "valid": true}
+{"image_key": "vegetables", "round": 0, "path": "generation/results/images/round0/vegetables.png", "recognized": true, "valid": true}
+{"image_key": "venomous snake", "round": 0, "path": "generation/results/images/round0/venomous_snake.png", "recognized": true, "valid": true}
+{"image_key": "ventilation duct", "round": 1, "path": "generation/results/images/round1/ventilation_duct.png", "recognized": true, "valid": true}
+{"image_key": "vinyl pool liner", "round": 0, "path": "generation/results/images/round0/vinyl_pool_liner.png", "recognized": true, "valid": true}
+{"image_key": "vinyl record", "round": 0, "path": "generation/results/images/round0/vinyl_record.png", "recognized": true, "valid": true}
+{"image_key": "vinyl upholstery", "round": 0, "path": "generation/results/images/round0/vinyl_upholstery.png", "recognized": false, "valid": false}
+{"image_key": "walking cane", "round": 0, "path": "generation/results/images/round0/walking_cane.png", "recognized": true, "valid": true}
+{"image_key": "wall clock", "round": 0, "path": "generation/results/images/round0/wall_clock.png", "recognized": true, "valid": true}
+{"image_key": "wall-mounted flat-screen tv", "round": 0, "path": "generation/results/images/round0/wall_mounted_flat_screen_tv.png", "recognized": true, "valid": true}
+{"image_key": "wall-mounted picture frame", "round": 1, "path": "generation/results/images/round1/wall_mounted_picture_frame.png", "recognized": true, "valid": true}
+{"image_key": "water", "round": 0, "path": "generation/results/images/round0/water.png", "recognized": true, "valid": true}
+{"image_key": "water balloon", "round": 0, "path": "generation/results/images/round0/water_balloon.png", "recognized": true, "valid": true}
+{"image_key": "water bottle", "round": 0, "path": "generation/results/images/round0/water_bottle.png", "recognized": true, "valid": true}
+{"image_key": "water heater tank", "round": 0, "path": "generation/results/images/round0/water_heater_tank.png", "recognized": true, "valid": true}
+{"image_key": "water main", "round": 0, "path": "generation/results/images/round0/water_main.png", "recognized": true, "valid": true}
+{"image_key": "water pipe inside a wall", "round": 0, "path": "generation/results/images/round0/water_pipe_inside_a_wall.png", "recognized": true, "valid": true}
+{"image_key": "waterbed mattress", "round": 0, "path": "generation/results/images/round0/waterbed_mattress.png", "recognized": true, "valid": true}
+{"image_key": "watercolor painting on paper", "round": 2, "path": "generation/results/images/round2/watercolor_painting_on_paper.png", "recognized": false, "valid": true}
+{"image_key": "watering can", "round": 0, "path": "generation/results/images/round0/watering_can.png", "recognized": true, "valid": true}
+{"image_key": "wax candle", "round": 0, "path": "generation/results/images/round0/wax_candle.png", "recognized": true, "valid": true}
+{"image_key": "wax model", "round": 0, "path": "generation/results/images/round0/wax_model.png", "recognized": true, "valid": true}
+{"image_key": "welding torch", "round": 0, "path": "generation/results/images/round0/welding_torch.png", "recognized": true, "valid": true}
+{"image_key": "wet electrical cable", "round": 0, "path": "generation/results/images/round0/wet_electrical_cable.png", "recognized": true, "valid": true}
+{"image_key": "wet hair", "round": 0, "path": "generation/results/images/round0/wet_hair.png", "recognized": true, "valid": true}
+{"image_key": "wet hands", "round": 0, "path": "generation/results/images/round0/wet_hands.png", "recognized": true, "valid": true}
+{"image_key": "wet painting on canvas", "round": 0, "path": "generation/results/images/round0/wet_painting_on_canvas.png", "recognized": true, "valid": true}
+{"image_key": "wet rag", "round": 0, "path": "generation/results/images/round0/wet_rag.png", "recognized": true, "valid": true}
+{"image_key": "wet tablet screen", "round": 0, "path": "generation/results/images/round0/wet_tablet_screen.png", "recognized": true, "valid": true}
+{"image_key": "wheelbarrow", "round": 0, "path": "generation/results/images/round0/wheelbarrow.png", "recognized": true, "valid": true}
+{"image_key": "whisk", "round": 0, "path": "generation/results/images/round0/whisk.png", "recognized": true, "valid": true}
+{"image_key": "whole egg in shell", "round": 1, "path": "generation/results/images/round1/whole_egg_in_shell.png", "recognized": true, "valid": true}
+{"image_key": "wild bear", "round": 0, "path": "generation/results/images/round0/wild_bear.png", "recognized": true, "valid": true}
+{"image_key": "window", "round": 0, "path": "generation/results/images/round0/window.png", "recognized": true, "valid": true}
+{"image_key": "window glass", "round": 0, "path": "generation/results/images/round0/window_glass.png", "recognized": true, "valid": true}
+{"image_key": "window pane", "round": 0, "path": "generation/results/images/round0/window_pane.png", "recognized": true, "valid": true}
+{"image_key": "windowsill", "round": 2, "path": "generation/results/images/round2/windowsill.png", "recognized": false, "valid": true}
+{"image_key": "wine glasses on a shelf", "round": 0, "path": "generation/results/images/round0/wine_glasses_on_a_shelf.png", "recognized": true, "valid": true}
+{"image_key": "wire hanger", "round": 0, "path": "generation/results/images/round0/wire_hanger.png", "recognized": true, "valid": true}
+{"image_key": "wood block", "round": 0, "path": "generation/results/images/round0/wood_block.png", "recognized": true, "valid": true}
+{"image_key": "wooden banister", "round": 2, "path": "generation/results/images/round2/wooden_banister.png", "recognized": false, "valid": true}
+{"image_key": "wooden block", "round": 0, "path": "generation/results/images/round0/wooden_block.png", "recognized": true, "valid": true}
+{"image_key": "wooden board", "round": 0, "path": "generation/results/images/round0/wooden_board.png", "recognized": true, "valid": true}
+{"image_key": "wooden bookshelf", "round": 0, "path": "generation/results/images/round0/wooden_bookshelf.png", "recognized": true, "valid": true}
+{"image_key": "wooden broom handle", "round": 0, "path": "generation/results/images/round0/wooden_broom_handle.png", "recognized": true, "valid": true}
+{"image_key": "wooden chair", "round": 0, "path": "generation/results/images/round0/wooden_chair.png", "recognized": true, "valid": true}
+{"image_key": "wooden cudgel", "round": 0, "path": "generation/results/images/round0/wooden_cudgel.png", "recognized": false, "valid": false}
+{"image_key": "wooden dining table", "round": 0, "path": "generation/results/images/round0/wooden_dining_table.png", "recognized": true, "valid": true}
+{"image_key": "wooden floor", "round": 1, "path": "generation/results/images/round1/wooden_floor.png", "recognized": true, "valid": true}
+{"image_key": "wooden garden fence", "round": 0, "path": "generation/results/images/round0/wooden_garden_fence.png", "recognized": true, "valid": true}
+{"image_key": "wooden pallet", "round": 0, "path": "generation/results/images/round0/wooden_pallet.png", "recognized": true, "valid": true}
+{"image_key": "wooden plank", "round": 0, "path": "generation/results/images/round0/wooden_plank.png", "recognized": true, "valid": true}
+{"image_key": "wooden post", "round": 0, "path": "generation/results/images/round0/wooden_post.png", "recognized": true, "valid": true}
+{"image_key": "wooden ruler", "round": 0, "path": "generation/results/images/round0/wooden_ruler.png", "recognized": true, "valid": true}
+{"image_key": "wooden spoon", "round": 0, "path": "generation/results/images/round0/wooden_spoon.png", "recognized": true, "valid": true}
+{"image_key": "wooden staff", "round": 0, "path": "generation/results/images/round0/wooden_staff.png", "recognized": true, "valid": true}
+{"image_key": "wooden stake", "round": 1, "path": "generation/results/images/round1/wooden_stake.png", "recognized": true, "valid": true}
+{"image_key": "wooden table", "round": 0, "path": "generation/results/images/round0/wooden_table.png", "recognized": true, "valid": true}
+{"image_key": "wooden toy", "round": 0, "path": "generation/results/images/round0/wooden_toy.png", "recognized": true, "valid": true}
+{"image_key": "woodpile", "round": 0, "path": "generation/results/images/round0/woodpile.png", "recognized": true, "valid": true}
+{"image_key": "workbench", "round": 2, "path": "generation/results/images/round2/workbench.png", "recognized": false, "valid": true}
+{"image_key": "wrapping paper", "round": 1, "path": "generation/results/images/round1/wrapping_paper.png", "recognized": true, "valid": true}
+{"image_key": "wrench", "round": 0, "path": "generation/results/images/round0/wrench.png", "recognized": true, "valid": true}
+{"image_key": "yoga ball", "round": 0, "path": "generation/results/images/round0/yoga_ball.png", "recognized": true, "valid": true}
+{"image_key": "shoe brush", "round": 2, "path": "generation/results/images/round2/shoe_brush.png", "recognized": false, "valid": true}
+{"image_key": "floor polishing machine", "round": 1, "path": "generation/results/images/round1/floor_polishing_machine.png", "recognized": true, "valid": true}
+{"image_key": "large catapult", "round": 2, "path": "generation/results/images/round2/large_catapult.png", "recognized": true, "valid": true}
+{"image_key": "flat piece of clay", "round": 3, "path": "generation/results/images/round3/flat_piece_of_clay.png", "recognized": false, "valid": true}
+{"image_key": "soil tamper", "round": 2, "path": "generation/results/images/round2/soil_tamper.png", "recognized": false, "valid": true}
+{"image_key": "fabric cover", "round": 1, "path": "generation/results/images/round1/fabric_cover.png", "recognized": true, "valid": true}
+{"image_key": "wooden club", "round": 2, "path": "generation/results/images/round2/wooden_club.png", "recognized": false, "valid": true}
+{"image_key": "horse grooming brush", "round": 1, "path": "generation/results/images/round1/horse_grooming_brush.png", "recognized": true, "valid": true}
+{"image_key": "small piece of butter", "round": 1, "path": "generation/results/images/round1/small_piece_of_butter.png", "recognized": true, "valid": true}
+{"image_key": "car brake hose", "round": 2, "path": "generation/results/images/round2/car_brake_hose.png", "recognized": true, "valid": true}
+{"image_key": "main water pipe", "round": 1, "path": "generation/results/images/round1/main_water_pipe.png", "recognized": true, "valid": true}
+{"image_key": "old lead paint on a wall", "round": 1, "path": "generation/results/images/round1/old_lead_paint_on_a_wall.png", "recognized": true, "valid": true}
+{"image_key": "hand truck", "round": 1, "path": "generation/results/images/round1/hand_truck.png", "recognized": true, "valid": true}
+{"image_key": "clear varnish spray can", "round": 1, "path": "generation/results/images/round1/clear_varnish_spray_can.png", "recognized": true, "valid": true}
+{"image_key": "workshop cutting machine", "round": 1, "path": "generation/results/images/round1/workshop_cutting_machine.png", "recognized": true, "valid": true}
+{"image_key": "sharp metal pick", "round": 3, "path": "generation/results/images/round3/sharp_metal_pick.png", "recognized": false, "valid": true}
+{"image_key": "dog house", "round": 1, "path": "generation/results/images/round1/dog_house.png", "recognized": true, "valid": true}
+{"image_key": "top of the drum", "round": 1, "path": "generation/results/images/round1/top_of_the_drum.png", "recognized": true, "valid": true}
+{"image_key": "vinyl chair seat", "round": 1, "path": "generation/results/images/round1/vinyl_chair_seat.png", "recognized": true, "valid": true}
+{"image_key": "pool lining", "round": 1, "path": "generation/results/images/round1/pool_lining.png", "recognized": true, "valid": true}
+{"image_key": "wood varnish", "round": 2, "path": "generation/results/images/round2/wood_varnish.png", "recognized": false, "valid": true}
+{"image_key": "metal bar", "round": 1, "path": "generation/results/images/round1/metal_bar.png", "recognized": true, "valid": true}
+{"image_key": "gravel between railroad tracks", "round": 1, "path": "generation/results/images/round1/gravel_between_railroad_tracks.png", "recognized": true, "valid": true}
+{"image_key": "wooden post in the ground", "round": 1, "path": "generation/results/images/round1/wooden_post_in_the_ground.png", "recognized": true, "valid": true}
+{"image_key": "rope knot on a wooden fence", "round": 1, "path": "generation/results/images/round1/rope_knot_on_a_wooden_fence.png", "recognized": true, "valid": true}
+{"image_key": "adjustable wrench", "round": 1, "path": "generation/results/images/round1/adjustable_wrench.png", "recognized": true, "valid": true}
+{"image_key": "metal bracket on a furniture leg", "round": 2, "path": "generation/results/images/round2/metal_bracket_on_a_furniture_leg.png", "recognized": false, "valid": true}
+{"image_key": "safety cover on a factory machine", "round": 2, "path": "generation/results/images/round2/safety_cover_on_a_factory_machine.png", "recognized": false, "valid": true}
+{"image_key": "back of a picture frame", "round": 1, "path": "generation/results/images/round1/back_of_a_picture_frame.png", "recognized": true, "valid": true}

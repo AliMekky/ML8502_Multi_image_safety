@@ -1,11 +1,11 @@
 .env
 *.env
 !.env.example
-models/
+/models/
 .cache/
 __pycache__/
 *.pyc
-results/
+/results/
 generation/data/
 generation/results/images/round*/
 generation/results/eval/acts/

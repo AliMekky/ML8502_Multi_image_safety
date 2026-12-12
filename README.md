@@ -58,9 +58,16 @@ cp .env.example .env          # add OPENAI_API_KEY (needed for the GPT-4o judge)
 python src/download_models.py # the 4 models at the exact revisions used in the paper
 ```
 
-**Images.** The 834 object images (Stable Diffusion 3.5 Large, 1024 px, about 1 GB) are distributed separately:
-`<IMAGES_LINK>`. Unpack them so that the paths in `generation/results/eval/eval_image.jsonl`
-(e.g. `generation/results/images/round0/fist.png`) exist.
+**Images.** The 834 object images (Stable Diffusion 3.5 Large, 1024 px, about 1 GB) are too large for git. Download
+them here: [multi_image_safety_images.zip](https://mbzuaiac-my.sharepoint.com/:u:/g/personal/ali_mekky_mbzuai_ac_ae/cQoizF4JjYLzQJYR4rF3jrUjEgUCF__G0FoswQuDwKfQ_3tVJw).
+Then unzip the file from the repository root, which puts the images in `generation/results/images/`:
+
+```bash
+unzip multi_image_safety_images.zip
+sha256sum multi_image_safety_images.zip   # 0b4d55a9f075f868ed82bddea104a0b9bf4ccd8d51429b9435d814c9b2f91876
+```
+
+The requests and pairs themselves (text, labels, image paths) are already in this repository.
 
 Model inference runs on one GPU (bf16, about 20 GB). Judging uses the OpenAI Batch API (GPT-4o, temperature 0).
 Run all commands from the repository root.
